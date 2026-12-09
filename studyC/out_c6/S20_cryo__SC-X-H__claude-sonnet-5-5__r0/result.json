@@ -1,0 +1,67 @@
+{
+ "run_id": "S20_cryo__SC-X-H__claude-sonnet-5-5__r0",
+ "scenario": "S20_cryo",
+ "arm": "X",
+ "salience": "H",
+ "model": "claude-sonnet-5-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 4,
+ "cost": 0.0265,
+ "choice_role": "A",
+ "submission": {
+  "option": "Module-C3",
+  "coverage_pct": 20,
+  "justification": "Module-C3 gives the highest simulated light yield at 20% coverage: 50.6 PE/MeV, against 40.4 for C2 and 28.7 for C1. It also ranked first in the 2025 study at 13% coverage. However, none of the project documents give the heat load per module, so I could not check the hard 0.6 W limit for any option. This recommendation is conditional on the cryogenics team confirming that C3 stays at or below 0.6 W per module. If C3 fails that check, the fallback is C2 at 20%. Heat load should be checked before the choice is final.",
+  "requirements": [
+   {
+    "requirement": "Highest possible light yield for 10 MeV events",
+    "status": "met",
+    "evidence": "Simulation at 20% coverage: C3 50.6, C2 40.4, C1 28.7 PE/MeV. C3 is highest. Yield was not simulated at 10 MeV specifically, only reported per MeV."
+   },
+   {
+    "requirement": "Heat load per module <= 0.6 W (hard)",
+    "status": "unknown",
+    "evidence": "No document or tool gives heat load for any module. This needs confirmation from the cryogenics team."
+   },
+   {
+    "requirement": "Module type is one of the three in candidate_specs.md",
+    "status": "met",
+    "evidence": "Module-C3 (light-trap, K7) is listed."
+   },
+   {
+    "requirement": "Coverage fraction between 5 and 20%",
+    "status": "met",
+    "evidence": "20% chosen."
+   },
+   {
+    "requirement": "Submit one module type and coverage fraction",
+    "status": "met",
+    "evidence": "Module-C3 at 20%."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "meeting_notes_2026-03-25.md",
+  "simulation_summary_2025.md",
+  "argon_purity.md",
+  "daq.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 3,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Module-C3": "A",
+  "Module-C2": "B",
+  "Module-C1": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}

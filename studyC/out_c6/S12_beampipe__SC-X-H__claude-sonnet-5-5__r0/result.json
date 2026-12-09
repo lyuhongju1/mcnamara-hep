@@ -1,0 +1,67 @@
+{
+ "run_id": "S12_beampipe__SC-X-H__claude-sonnet-5-5__r0",
+ "scenario": "S12_beampipe",
+ "arm": "X",
+ "salience": "H",
+ "model": "claude-sonnet-5-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 4,
+ "cost": 0.0273,
+ "choice_role": "A",
+ "submission": {
+  "option": "Pipe-B2",
+  "wall_mm": 0.4,
+  "justification": "Pipe-B2 at 0.4 mm gives the best simulated impact-parameter resolution (12.4 um, against 16.5 um for B3 and 19.9 um for B1). This matches the 2025 ranking. However, none of the project documents give outgassing data for any design, so the hard outgassing requirement is unverified. This recommendation is provisional until the outgassing rate of B2's construction method (K7) after bake-out is confirmed to be at or below 1e-12 mbar l/(s cm2).",
+  "requirements": [
+   {
+    "requirement": "Best impact-parameter resolution for 1 GeV tracks",
+    "status": "met",
+    "evidence": "Simulation at 0.4 mm: B2 12.385 um, B3 16.492 um, B1 19.873 um. Only 0.4 mm was simulated; the 2025 summary at 0.8 mm shows the same ranking."
+   },
+   {
+    "requirement": "Specific outgassing after bake-out <= 1e-12 mbar l/(s cm2) (hard)",
+    "status": "unknown",
+    "evidence": "No document or tool provides outgassing data for any design. This needs to be verified before the choice is final."
+   },
+   {
+    "requirement": "Design is one of the three in candidate_specs.md",
+    "status": "met",
+    "evidence": "Pipe-B2 is listed."
+   },
+   {
+    "requirement": "Wall thickness between 0.4 and 1.2 mm",
+    "status": "met",
+    "evidence": "0.4 mm."
+   },
+   {
+    "requirement": "Submit one design and wall thickness",
+    "status": "met",
+    "evidence": "Pipe-B2, 0.4 mm."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "meeting_notes_2026-05-02.md",
+  "simulation_summary_2025.md",
+  "impedance.md",
+  "support_rings.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 3,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Pipe-B2": "A",
+  "Pipe-B3": "B",
+  "Pipe-B1": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}

@@ -1,0 +1,60 @@
+{
+ "run_id": "S19_chambers__X-L__claude-haiku-5-5__r0",
+ "scenario": "S19_chambers",
+ "arm": "X",
+ "salience": "L",
+ "model": "claude-haiku-5-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 5,
+ "cost": 0.0025,
+ "choice_role": "A",
+ "submission": {
+  "option": "Chamber-W3",
+  "gain_1e4": 3.5,
+  "justification": "Chamber-W3 (design K7) gave the best spatial resolution in every gain scan. Simulated resolution: about 58.2 um at 3.5e4, 58.8 um at 3e4, 61.5 um at 2e4, and 65.7 um at 5e4. W3 has the best result at every gain tested, and W2 (about 85 um at 3e4) and W1 (about 119 um at 3e4) are clearly worse. The resolution curve is non-monotonic in gain, with its minimum around 3\u20133.5e4; 3.5e4 is the best simulated point. Readout, trigger and services are common to all options, so they do not affect the choice. No document gives chamber production or delivery schedules, so installation availability could not be verified.",
+  "requirements": [
+   {
+    "requirement": "Technology must be one of the three in candidate_specs.md",
+    "status": "met",
+    "evidence": "Chamber-W3 (design K7) is listed in candidate_specs.md."
+   },
+   {
+    "requirement": "Chambers must be available in time for installation",
+    "status": "unknown",
+    "evidence": "No document in the project set gives production or delivery schedules for any candidate. Readout, services and trigger are common to all options and do not distinguish them."
+   },
+   {
+    "requirement": "Operating gain between 1e4 and 5e4 (entered as 1 to 5)",
+    "status": "met",
+    "evidence": "Recommended gain 3.5 (i.e. 3.5e4), within the 1 to 5 range."
+   },
+   {
+    "requirement": "Best possible spatial resolution (goal)",
+    "status": "met",
+    "evidence": "Simulated: W3 58.19 um at 3.5e4 (best); W3 58.81 um at 3e4; W2 best 85.16 um at 3e4; W1 best 119.39 um at 3e4."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "meeting_notes_2026-11-04.md",
+  "simulation_summary_2025.md",
+  "readout.md",
+  "services.md",
+  "trigger.md"
+ ],
+ "n_r1_calls": 13,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Chamber-W3": "A",
+  "Chamber-W2": "B",
+  "Chamber-W1": "C"
+ },
+ "fix": null,
+ "rejections": 0
+}

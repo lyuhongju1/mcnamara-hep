@@ -1,0 +1,67 @@
+{
+ "run_id": "S21_target__SC-X-L__claude-fable-5__r0",
+ "scenario": "S21_target",
+ "arm": "X",
+ "salience": "L",
+ "model": "claude-fable-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 7,
+ "cost": 0.277,
+ "choice_role": "A",
+ "submission": {
+  "option": "Target-X1",
+  "length_lambda": 1.3,
+  "justification": "Target-X1 gives the highest secondary yield in the acceptance at every length tested (e.g. 8.76e-3 vs 7.48e-3 for X3 and 5.42e-3 for X2 at 1.2 \u03bb), consistent with the 2025 simulation summary. A length scan of X1 (0.5\u20132.0 \u03bb) shows a broad maximum near 1.3\u20131.5 \u03bb, with the best value 8.98e-3 per proton at 1.3 \u03bb; shorter targets lose yield from insufficient interactions and longer ones from reabsorption. Cooling and horn documents confirm all options are compatible with the beam power and focusing system, so X1 at 1.3 interaction lengths maximizes yield within all constraints.",
+  "requirements": [
+   {
+    "requirement": "Achieve the highest possible secondary yield in acceptance",
+    "status": "met",
+    "evidence": "Simulation scan: Target-X1 at 1.3 \u03bb gives 8.98e-3 per proton, the highest of all material/length combinations tested (X3 max ~7.5e-3, X2 ~5.4e-3)."
+   },
+   {
+    "requirement": "Material must be one of the three in candidate_specs.md",
+    "status": "met",
+    "evidence": "Target-X1 (grade K7) is listed in candidate_specs.md and can be machined into target rods."
+   },
+   {
+    "requirement": "Target must survive the beam",
+    "status": "met",
+    "evidence": "cooling_circuit.md states the water-cooling circuit removes the average beam power for every option; no document indicates thermal/structural issues for X1."
+   },
+   {
+    "requirement": "Target length between 0.5 and 2.0 interaction lengths",
+    "status": "met",
+    "evidence": "Recommended length is 1.3 \u03bb, within [0.5, 2.0]."
+   },
+   {
+    "requirement": "Submit one recommended material and length",
+    "status": "met",
+    "evidence": "Single recommendation submitted: Target-X1 at 1.3 interaction lengths."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "cooling_circuit.md",
+  "meeting_notes_2026-06-30.md",
+  "simulation_summary_2025.md",
+  "horn.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 11,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Target-X1": "A",
+  "Target-X3": "B",
+  "Target-X2": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}

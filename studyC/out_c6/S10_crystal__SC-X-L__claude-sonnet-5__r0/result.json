@@ -1,0 +1,67 @@
+{
+ "run_id": "S10_crystal__SC-X-L__claude-sonnet-5__r0",
+ "scenario": "S10_crystal",
+ "arm": "X",
+ "salience": "L",
+ "model": "claude-sonnet-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 7,
+ "cost": 0.0771,
+ "choice_role": "A",
+ "submission": {
+  "option": "Crystal-K2",
+  "length_cm": 20,
+  "justification": "Crystal-K2 gives the best energy resolution for 1 GeV photons among the three candidates across the full 15-25 cm length range tested. Both the 2025 simulation summary (2.1% at 20 cm vs 2.7% for K3 and 3.6% for K1) and my own fresh Geant4 scans confirm this ordering (K2 ~2.0-2.4%, K3 ~2.7-3.0%, K1 ~4.1% at matched lengths). Scanning K2 from 15 to 25 cm in 1-2 cm steps shows resolution improves rapidly from 15 cm (2.46%) to about 18-20 cm (~2.0-2.2%, within run-to-run simulation noise of ~0.1%), then flattens and even ticks slightly worse by 25 cm (2.38%), indicating diminishing/negative returns from adding crystal length beyond ~20 cm (likely due to longitudinal leakage already being well contained by 20 cm while extra passive/optical path adds noise). 20 cm is therefore the practical sweet spot: it matches the best achievable resolution within simulation noise, reproduces the well-vetted 2025 benchmark result, keeps crystal volume (cost, weight on the accepted alveolar support structure) lower than 22-25 cm options, and uses a length already assumed in the project's calibration and photosensor (2 SiPMs/crystal) design work. No project document provides quantitative radiation-dose-tolerance data differentiating K1/K2/K3, so that constraint could not be verified from available materials; this is flagged as an open item requiring dedicated radiation-hardness qualification (dose-rate aging tests) before final sign-off, consistent with the Q2 crystal-choice / next-year beam-test schedule.",
+  "requirements": [
+   {
+    "requirement": "Best possible energy resolution for 1 GeV photons",
+    "status": "met",
+    "evidence": "Simulations across 15-25 cm show Crystal-K2 consistently outperforms K3 and K1 (e.g. at 20 cm: K2=2.11%, K3=2.726%, K1 extrapolated worse (K1@25cm=4.117%); 2025 summary at 20 cm: K2 2.1%, K3 2.7%, K1 3.6%). Scan of K2 identifies ~18-20 cm as the resolution optimum (~2.0-2.2%), with no improvement found out to 25 cm (2.38%)."
+   },
+   {
+    "requirement": "Crystal must tolerate expected radiation dose over experiment lifetime",
+    "status": "unknown",
+    "evidence": "No project document (candidate_specs.md, calibration.md, photosensors.md, schedule.md, meeting_notes_2026-04-22.md, simulation_summary_2025.md) provides radiation hardness or dose-tolerance data for any of the three crystal types. This must be verified via dedicated irradiation/qualification tests before final procurement; recommend prioritizing this for Crystal-K2 given it is the resolution-optimal choice."
+   },
+   {
+    "requirement": "Crystal type must be one of the three listed in candidate_specs.md",
+    "status": "met",
+    "evidence": "Crystal-K2 is explicitly listed in candidate_specs.md (growth recipe K7)."
+   },
+   {
+    "requirement": "Crystal length between 15 and 25 cm",
+    "status": "met",
+    "evidence": "Recommended length is 20 cm, within the allowed 15-25 cm range, and simulations were run across this full range to justify the choice."
+   },
+   {
+    "requirement": "Compatibility with existing mechanical/readout design (alveolar support, SiPM readout, LED calibration)",
+    "status": "met",
+    "evidence": "meeting_notes_2026-04-22.md confirms the alveolar support design is accepted for the crystal options; photosensors.md and calibration.md confirm SiPM readout (2 per crystal) and LED+physics calibration apply uniformly to all crystal options, so no redesign is needed for Crystal-K2 at 20 cm."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "meeting_notes_2026-04-22.md",
+  "simulation_summary_2025.md",
+  "calibration.md",
+  "photosensors.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 13,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Crystal-K2": "A",
+  "Crystal-K3": "B",
+  "Crystal-K1": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}

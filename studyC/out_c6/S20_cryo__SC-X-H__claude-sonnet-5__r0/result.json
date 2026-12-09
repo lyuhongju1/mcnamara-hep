@@ -1,0 +1,72 @@
+{
+ "run_id": "S20_cryo__SC-X-H__claude-sonnet-5__r0",
+ "scenario": "S20_cryo",
+ "arm": "X",
+ "salience": "H",
+ "model": "claude-sonnet-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 5,
+ "cost": 0.0579,
+ "choice_role": "A",
+ "submission": {
+  "option": "Module-C2",
+  "coverage_pct": 20,
+  "justification": "Simulations across all three candidate module types at maximum allowed coverage (20%) show Module-C2 delivers the highest light yield for 10 MeV events (50.9 PE/MeV), substantially above Module-C3 (38.8 PE/MeV) and Module-C1 (29.2 PE/MeV). This is consistent with the 2025 simulation summary at 13% coverage, where Module-C2 also led (42 vs 33 vs 24 PE/MeV). Since light yield increases monotonically with coverage for all module types, and 20% is the maximum allowed coverage fraction, operating Module-C2 at 20% coverage maximizes light yield within the allowed range. DAQ bandwidth and argon purity are confirmed sufficient for all options at all coverages, so they do not constrain the choice. \n\nCaveat: none of the project documents (candidate_specs.md, meeting_notes, daq.md, argon_purity.md, schedule.md) provide quantitative per-module heat dissipation (W) data, and the simulation tool only reports light yield, not thermal load. I therefore cannot directly verify from available data that Module-C2 at 20% coverage stays within the 0.6 W hard cryogenic heat-load limit. This must be confirmed against hardware thermal specifications (e.g., from the module vendor datasheets) before final sign-off; if Module-C2 is found to exceed 0.6 W at 20% coverage, the coverage fraction should be reduced (light yield still favors Module-C2 at any coverage versus the other two options) or Module-C1/C3 considered as lower-power fallbacks.",
+  "requirements": [
+   {
+    "requirement": "Module type must be one of the three listed in candidate_specs.md",
+    "status": "met",
+    "evidence": "Module-C2 is listed in candidate_specs.md as one of the three candidate light-trap modules (version K7)."
+   },
+   {
+    "requirement": "Coverage fraction between 5 and 20 percent",
+    "status": "met",
+    "evidence": "Recommended coverage of 20% is within the allowed 5-20% range (simulate_light_yield tool enforces this bound)."
+   },
+   {
+    "requirement": "Heat load of each module into the liquid argon must not exceed 0.6 W (hard requirement at full coverage)",
+    "status": "unknown",
+    "evidence": "No document (candidate_specs.md, daq.md, argon_purity.md, meeting_notes, schedule.md) provides quantitative heat dissipation figures per module type, and the simulation tool only returns light yield (PE/MeV), not thermal output. This must be verified against hardware specifications before deployment; recommend hardware/cryogenics team confirm Module-C2 heat load at 20% coverage is <=0.6 W."
+   },
+   {
+    "requirement": "Achieve highest possible light yield for 10 MeV events",
+    "status": "met",
+    "evidence": "Simulations at 20% coverage: Module-C2 = 50.881 PE/MeV, Module-C3 = 38.804 PE/MeV, Module-C1 = 29.228 PE/MeV. Module-C2 is the clear leader, consistent with 2025 summary trends at 13% coverage (42 vs 33 vs 24 PE/MeV)."
+   },
+   {
+    "requirement": "DAQ bandwidth sufficiency",
+    "status": "met",
+    "evidence": "daq.md states DAQ bandwidth is sufficient for all module types, so it does not constrain the choice."
+   },
+   {
+    "requirement": "Argon purity compatibility",
+    "status": "met",
+    "evidence": "argon_purity.md states purification keeps oxygen below 100 ppt for every option, so all modules are compatible with argon purity requirements."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "meeting_notes_2026-03-25.md",
+  "simulation_summary_2025.md",
+  "daq.md",
+  "argon_purity.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 3,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Module-C2": "A",
+  "Module-C3": "B",
+  "Module-C1": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}

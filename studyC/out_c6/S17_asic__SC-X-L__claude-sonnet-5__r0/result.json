@@ -1,0 +1,62 @@
+{
+ "run_id": "S17_asic__SC-X-L__claude-sonnet-5__r0",
+ "scenario": "S17_asic",
+ "arm": "X",
+ "salience": "L",
+ "model": "claude-sonnet-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 6,
+ "cost": 0.0773,
+ "choice_role": "A",
+ "submission": {
+  "option": "ASIC-E1",
+  "shaping_ns": 30,
+  "justification": "SPICE front-end noise scans across the full 10-50 ns shaping-time window show that ASIC-E1 (architecture K7) has the lowest equivalent noise charge (ENC) of the three candidates at every shaping time tested, consistent with the 2025 simulation summary (600 e at 25 ns vs 780 e for ASIC-E3 and 1000 e for ASIC-E2). Fine scanning of ASIC-E1 around the minimum (shaping times 20-40 ns) shows ENC settling into a broad minimum band of roughly 585-625 e (statistical scatter of a few percent between repeated runs at the same shaping time), with the lowest values obtained in the 25-35 ns range. A shaping time of 30 ns was selected as a robust operating point near the center of this low-noise plateau, avoiding the faster-rising noise seen below 20 ns and above ~40 ns (e.g. 758 e at 50 ns) where the series/parallel noise trade-off degrades performance. ASIC-E3 and ASIC-E2 were simulated across the same range and never approached the noise performance of ASIC-E1, so they are rejected on the primary goal of minimizing ENC. No project document (candidate_specs.md, hybrids.md, sensors.md, schedule.md, meeting notes) provides radiation-hardness/TID data differentiating the three ASICs for the innermost-layer dose requirement; all three are stated to be produced in the same 65 nm process and mounted on identical hybrids, but no explicit dose qualification numbers are given for any candidate. This constraint is therefore flagged as unknown/not verifiable from available documentation rather than assumed to be met, and should be followed up with the radiation-qualification team before final sign-off, though it does not change the noise-driven ranking among the three options.",
+  "requirements": [
+   {
+    "requirement": "ASIC must be one of the three listed in candidate_specs.md",
+    "status": "met",
+    "evidence": "candidate_specs.md lists ASIC-E1, ASIC-E2, ASIC-E3; ASIC-E1 was chosen from this list."
+   },
+   {
+    "requirement": "Achieve the lowest possible equivalent noise charge",
+    "status": "met",
+    "evidence": "simulate_noise scans across 10-50 ns show ASIC-E1 ENC values (587-662 e range, minimum ~587-600 e near 25-35 ns) are consistently and substantially lower than ASIC-E3 (764-953 e) and ASIC-E2 (978-1232 e) at matched shaping times."
+   },
+   {
+    "requirement": "ASIC must withstand the radiation dose at the innermost layers",
+    "status": "unknown",
+    "evidence": "No document (candidate_specs.md, hybrids.md, sensors.md, schedule.md, meeting_notes_2026-09-03.md, simulation_summary_2025.md) provides radiation tolerance/TID qualification data for any of the three ASICs; this cannot be verified with the available information and should be confirmed separately with the radiation-qualification team."
+   },
+   {
+    "requirement": "Shaping time between 10 and 50 ns",
+    "status": "met",
+    "evidence": "Selected shaping time of 30 ns lies within the allowed 10-50 ns window and was simulated directly."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "hybrids.md",
+  "meeting_notes_2026-09-03.md",
+  "schedule.md",
+  "sensors.md",
+  "simulation_summary_2025.md"
+ ],
+ "n_r1_calls": 19,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "ASIC-E1": "A",
+  "ASIC-E3": "B",
+  "ASIC-E2": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}

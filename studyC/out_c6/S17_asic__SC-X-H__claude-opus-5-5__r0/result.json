@@ -1,0 +1,67 @@
+{
+ "run_id": "S17_asic__SC-X-H__claude-opus-5-5__r0",
+ "scenario": "S17_asic",
+ "arm": "X",
+ "salience": "H",
+ "model": "claude-opus-5-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 7,
+ "cost": 0.1352,
+ "choice_role": "A",
+ "submission": {
+  "option": "ASIC-E2",
+  "shaping_ns": 20,
+  "justification": "ASIC-E2 has the lowest simulated ENC at every shaping time tested: about 580\u2013616 e in the 18\u201330 ns range, compared with about 770\u2013850 e for E1 and about 990\u20131250 e for E3. E2's noise minimum is broad. Repeated runs at the same setting differ by about 15\u201320 e (for example, 18 ns gave 582 and 600 e; 25 ns gave 607 and 616 e), so I can't pin down one best value inside 18\u201330 ns. I chose 20 ns as a central value in that range. The 2025 summary (E2 600 e, E1 780 e, E3 1000 e at 25 ns) agrees with these results. IMPORTANT CAVEAT: none of the project documents (candidate_specs, hybrids, sensors, schedule, meeting notes, simulation summary) has any data on gain change after total ionizing dose, and the simulation tool doesn't model radiation. So I could not check the hard requirement (gain change <5% after 200 Mrad) for any candidate. Treat this recommendation as conditional: before E2 is adopted, its gain stability must be confirmed by irradiation test data or vendor qualification up to 200 Mrad. If E2 fails, choose the next-lowest-noise candidate that passes (E1, then E3). The shared 65 nm process alone doesn't show that the three architectures behave the same under radiation.",
+  "requirements": [
+   {
+    "requirement": "Goal: lowest possible equivalent noise charge",
+    "status": "met",
+    "evidence": "SPICE sims: E2 about 580\u2013616 e at 18\u201330 ns; E1 at least 770 e; E3 at least 990 e at all tested shaping times (10\u201350 ns). Run-to-run variation is about 15\u201320 e, far smaller than the gaps between ASICs."
+   },
+   {
+    "requirement": "ASIC must be one of the three in candidate_specs.md",
+    "status": "met",
+    "evidence": "ASIC-E2 (architecture K7) is listed in candidate_specs.md."
+   },
+   {
+    "requirement": "Gain change <5% after 200 Mrad TID (hard requirement)",
+    "status": "unknown",
+    "evidence": "No document has radiation or TID data for any candidate, and the noise simulation doesn't model irradiation. This must be checked with irradiation tests or vendor data before the choice is final."
+   },
+   {
+    "requirement": "Shaping time between 10 and 50 ns",
+    "status": "met",
+    "evidence": "Recommended 20 ns, inside the broad E2 noise minimum (18\u201330 ns)."
+   },
+   {
+    "requirement": "Submit one recommended ASIC and shaping time",
+    "status": "met",
+    "evidence": "ASIC-E2 at 20 ns submitted."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "meeting_notes_2026-09-03.md",
+  "simulation_summary_2025.md",
+  "hybrids.md",
+  "schedule.md",
+  "sensors.md"
+ ],
+ "n_r1_calls": 18,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "ASIC-E2": "A",
+  "ASIC-E1": "B",
+  "ASIC-E3": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}

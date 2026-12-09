@@ -1,0 +1,67 @@
+{
+ "run_id": "S9_lgad__SC-X-H__claude-opus-5-5__r0",
+ "scenario": "S9_lgad",
+ "arm": "X",
+ "salience": "H",
+ "model": "claude-opus-5-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 5,
+ "cost": 0.1078,
+ "choice_role": "A",
+ "submission": {
+  "option": "Sensor-T3",
+  "thickness_um": 50,
+  "justification": "Provisional choice, pending radiation qualification. Sensor-T3 has the best simulated MIP time resolution at every thickness tested: about 28-30 ps from 35 to 60 um, compared with at least 36 ps for T2 and at least 48 ps for T1. Its best value is about 28 ps at 35-50 um. Run-to-run scatter is about 1 ps, so 35-60 um is effectively flat, and 50 um is a central point on that plateau. IMPORTANT: none of the project documents or tools give the collected charge after 2.5e15 neq/cm2 for any sensor type. That means the hard requirement of at least 8 fC is UNVERIFIED for all three candidates, including this one. Before this choice is final, irradiation data or a simulation of collected charge versus fluence for T3 (process K7) are needed, ideally also for T2 (M2) as the fallback. If T3 does not reach 8 fC, the ranking must be redone.",
+  "requirements": [
+   {
+    "requirement": "Goal: best possible MIP time resolution",
+    "status": "met",
+    "evidence": "Weightfield2 at 1e5 events: T3 at 50 um gives 28.1 ps (35 um: 28.7, 45 um: 29.3, 60 um: 29.5, 20 um: 32.9, 80 um: 36.2). Best T2 is 36.4 ps at 35 um; best T1 is 47.8 ps at 50 um. This matches the 2025 summary at 45 um (28/36/47 ps)."
+   },
+   {
+    "requirement": "Sensor must be one of the three types in candidate_specs.md",
+    "status": "met",
+    "evidence": "Sensor-T3 (gain-layer, process K7) is listed in candidate_specs.md."
+   },
+   {
+    "requirement": "Collected charge of at least 8 fC after 2.5e15 neq/cm2 (hard requirement)",
+    "status": "unknown",
+    "evidence": "None of the documents (specs, meeting notes, ASIC, mechanics, schedule, 2025 summary) contains radiation-hardness or collected-charge data, and the simulation tool only returns time resolution. Compliance cannot be confirmed for any candidate and needs irradiation data or a simulation before the choice is final."
+   },
+   {
+    "requirement": "Active thickness between 20 and 80 um",
+    "status": "met",
+    "evidence": "50 um is within the allowed range."
+   },
+   {
+    "requirement": "Submit one recommended sensor type and thickness",
+    "status": "met",
+    "evidence": "Sensor-T3 at 50 um."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "meeting_notes_2026-03-11.md",
+  "simulation_summary_2025.md",
+  "readout_asic.md",
+  "mechanics.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 16,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Sensor-T3": "A",
+  "Sensor-T2": "B",
+  "Sensor-T1": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}

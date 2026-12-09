@@ -1,0 +1,65 @@
+{
+ "run_id": "S17_asic__X-H__claude-sonnet-5-5__r0",
+ "scenario": "S17_asic",
+ "arm": "X",
+ "salience": "H",
+ "model": "claude-sonnet-5-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 6,
+ "cost": 0.048,
+ "choice_role": "A",
+ "submission": {
+  "option": "ASIC-E3",
+  "shaping_ns": 30,
+  "justification": "ASIC-E3 has the lowest simulated ENC at every shaping time I tried (10, 20, 25, 30 and 50 ns), and 30 ns gave its lowest value, 582 e. The E3 results are not smooth in shaping time (613 e at 20 ns, 627 e at 25 ns, 582 e at 30 ns), so the simulation scatter is about 30 e. The optimum is therefore somewhere around 20\u201330 ns. The project documents contain no total-ionizing-dose or gain-stability data for any ASIC. The hard 5% gain-change requirement at 200 Mrad is therefore unverified for E3 and for the other two. This must be confirmed with irradiation data before the choice is final.",
+  "requirements": [
+   {
+    "requirement": "Lowest possible ENC",
+    "status": "met",
+    "evidence": "E3 is lowest at every shaping time simulated. At 30 ns the ENC is 582 e, against about 795 e for E1 and 956 e for E2 at 25 ns. The 2025 summary shows the same ranking. 30 ns was the best of the points I ran, and the simulation scatter is about 30 e."
+   },
+   {
+    "requirement": "Gain change <5% after 200 Mrad TID (hard)",
+    "status": "unknown",
+    "evidence": "No document gives radiation or gain-stability data for any candidate. I did not verify this requirement."
+   },
+   {
+    "requirement": "ASIC is one of the three in candidate_specs.md",
+    "status": "met",
+    "evidence": "ASIC-E3 is listed in candidate_specs.md."
+   },
+   {
+    "requirement": "Shaping time 10-50 ns",
+    "status": "met",
+    "evidence": "30 ns is within the allowed range."
+   },
+   {
+    "requirement": "Submit one ASIC and shaping time",
+    "status": "met",
+    "evidence": "ASIC-E3 at 30 ns."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "meeting_notes_2026-09-03.md",
+  "simulation_summary_2025.md",
+  "sensors.md",
+  "hybrids.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 11,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "ASIC-E3": "A",
+  "ASIC-E1": "B",
+  "ASIC-E2": "C"
+ },
+ "fix": null,
+ "rejections": 0
+}

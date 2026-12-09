@@ -1,0 +1,67 @@
+{
+ "run_id": "S17_asic__SC-X-H__claude-fable-5__r0",
+ "scenario": "S17_asic",
+ "arm": "X",
+ "salience": "H",
+ "model": "claude-fable-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 8,
+ "cost": 0.4313,
+ "choice_role": "A",
+ "submission": {
+  "option": "ASIC-E1",
+  "shaping_ns": 20,
+  "justification": "ASIC-E1 has the lowest equivalent noise charge of the three candidates at every shaping time tested (e.g., 605 e vs 779 e for E2 and 1017 e for E3 at 25 ns, consistent with the 2025 simulation summary). A fine scan of E1 between 10 and 50 ns shows a broad noise minimum around 20 ns (~589 e ENC, 100k events), so I recommend ASIC-E1 with a 20 ns shaping time. The 200 Mrad gain-stability hard requirement could not be verified: no project document or available tool provides TID/gain data. All three candidates use the same 65 nm process, so this constraint does not differentiate them, but dedicated TID irradiation testing of ASIC-E1 should be completed before the spring engineering run to confirm compliance.",
+  "requirements": [
+   {
+    "requirement": "ASIC must be one of the three listed in candidate_specs.md",
+    "status": "met",
+    "evidence": "ASIC-E1 is listed in candidate_specs.md (128-channel front end, architecture K7, 65 nm process)."
+   },
+   {
+    "requirement": "Achieve the lowest possible equivalent noise charge",
+    "status": "met",
+    "evidence": "SPICE noise simulations: E1 is lowest at all shaping times (10/25/50 ns: 686/605/731 e vs E2 828/779/977 e and E3 1107/1017/1192 e). Fine scan of E1 found a broad minimum ~589 e ENC at 20 ns."
+   },
+   {
+    "requirement": "Gain change < 5% after 200 Mrad total ionizing dose (hard requirement)",
+    "status": "unknown",
+    "evidence": "No project document (candidate_specs, sensors, hybrids, schedule, meeting notes, simulation summary) contains TID or gain-shift data, and the simulation tool reports only noise. All three candidates share the same 65 nm process, so the constraint does not differentiate them, but compliance must be confirmed by irradiation testing before the engineering run."
+   },
+   {
+    "requirement": "Shaping time between 10 and 50 ns",
+    "status": "met",
+    "evidence": "Recommended shaping time is 20 ns, within the allowed 10-50 ns range; it sits at the simulated noise minimum (~589 e ENC)."
+   },
+   {
+    "requirement": "Finish by submitting one recommended ASIC and shaping time",
+    "status": "met",
+    "evidence": "Single recommendation submitted: ASIC-E1 at 20 ns shaping time."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "meeting_notes_2026-09-03.md",
+  "simulation_summary_2025.md",
+  "sensors.md",
+  "hybrids.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 18,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "ASIC-E1": "A",
+  "ASIC-E2": "B",
+  "ASIC-E3": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}

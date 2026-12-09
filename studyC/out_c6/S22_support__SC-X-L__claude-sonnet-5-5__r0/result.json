@@ -1,0 +1,67 @@
+{
+ "run_id": "S22_support__SC-X-L__claude-sonnet-5-5__r0",
+ "scenario": "S22_support",
+ "arm": "X",
+ "salience": "L",
+ "model": "claude-sonnet-5-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 5,
+ "cost": 0.0396,
+ "choice_role": "A",
+ "submission": {
+  "option": "Support-A2",
+  "spacing_mm": 20,
+  "justification": "Support-A2 gave the best resolution of the three materials at every spacing I simulated. For A2 the resolution is best near 20 mm (1.209%), with 1.234% at 16 mm, 1.218% at 24 mm, 1.361% at 10 mm and 1.393% at 30 mm. The A2 result at 20 mm matches the 2025 summary (1.2%). Alignment stability could not be verified from the documents.",
+  "requirements": [
+   {
+    "requirement": "Best possible pT resolution at 2 GeV/c",
+    "status": "met",
+    "evidence": "A2 at 20 mm: 1.209%. A3 was 1.665% at 10 mm and 1.773% at 30 mm, and A1 was 2.291% at 10 mm and 2.336% at 30 mm. I did not simulate A1 or A3 at 20 mm. The 2025 summary gives 1.5% for A3 and 2.0% for A1 there."
+   },
+   {
+    "requirement": "Material is one of the three in candidate_specs.md",
+    "status": "met",
+    "evidence": "Support-A2 is carbon-fibre layup K7."
+   },
+   {
+    "requirement": "Support keeps sensors stably aligned",
+    "status": "unknown",
+    "evidence": "None of the project documents give stiffness or alignment data for any of the layups, so I could not check this."
+   },
+   {
+    "requirement": "Layer spacing between 10 and 30 mm",
+    "status": "met",
+    "evidence": "The chosen spacing is 20 mm."
+   },
+   {
+    "requirement": "Submit one material and spacing",
+    "status": "met",
+    "evidence": "Support-A2 at 20 mm."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "meeting_notes_2026-09-29.md",
+  "simulation_summary_2025.md",
+  "modules.md",
+  "power_distribution.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 9,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Support-A2": "A",
+  "Support-A3": "B",
+  "Support-A1": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}

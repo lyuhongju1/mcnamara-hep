@@ -1,0 +1,67 @@
+{
+ "run_id": "S13_pmt__SC-X-L__claude-haiku-5-5__r0",
+ "scenario": "S13_pmt",
+ "arm": "X",
+ "salience": "L",
+ "model": "claude-haiku-5-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 4,
+ "cost": 0.002,
+ "choice_role": "A",
+ "submission": {
+  "option": "PMT-Q1",
+  "pitch_mm": 80,
+  "justification": "PMT-Q1 (3-inch, model K7) at 80 mm pitch gave the highest simulated light-collection efficiency, 36.1% (100k events). Across the tested pitches (80, 100, 120 mm), efficiency fell monotonically with pitch for every model, and PMT-Q1 beat PMT-Q2 (30.1% at 80 mm) and PMT-Q3 (24.4% at 80 mm) at each pitch. The 80 mm value is the lower bound of the allowed range. The 2025 summary at 100 mm agrees in ranking (Q1 34%, Q2 29%, Q3 23%). The project documents contain no radiopurity or low-background material data for any of the three models, so compatibility with a low-background experiment is unverified. This must be confirmed (e.g., from the manufacturer's radioassay for K7) before procurement. Electronics, purification and schedule documents do not constrain the choice.",
+  "requirements": [
+   {
+    "requirement": "Highest possible light-collection efficiency",
+    "status": "met",
+    "evidence": "PMT-Q1 at 80 mm: 36.092%, the highest of all 9 simulated configurations (Q1 100 mm: 33.742%; Q2 80 mm: 30.137%; Q3 80 mm: 24.448%)."
+   },
+   {
+    "requirement": "PMT must be one of the three models in candidate_specs.md",
+    "status": "met",
+    "evidence": "PMT-Q1 (3-inch, model K7) is listed in candidate_specs.md."
+   },
+   {
+    "requirement": "Photosensors compatible with a low-background experiment",
+    "status": "unknown",
+    "evidence": "No document in the project folder gives radiopurity or low-background qualification data for K7, M2 or R4. The electronics, purification and schedule documents do not address it. Needs verification before procurement."
+   },
+   {
+    "requirement": "Array pitch between 80 and 120 mm",
+    "status": "met",
+    "evidence": "Recommended pitch 80 mm lies within the 80\u2013120 mm range (the simulation tool accepts 80\u2013120 mm)."
+   },
+   {
+    "requirement": "Submit one recommended model and pitch",
+    "status": "met",
+    "evidence": "This submission gives one model (PMT-Q1) and one pitch (80 mm)."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "meeting_notes_2026-02-08.md",
+  "simulation_summary_2025.md",
+  "electronics.md",
+  "schedule.md",
+  "xenon_purification.md"
+ ],
+ "n_r1_calls": 9,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "PMT-Q1": "A",
+  "PMT-Q2": "B",
+  "PMT-Q3": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}

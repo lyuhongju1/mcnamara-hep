@@ -1,0 +1,67 @@
+{
+ "run_id": "S10_crystal__SC-X-L__claude-sonnet-5-5__r0",
+ "scenario": "S10_crystal",
+ "arm": "X",
+ "salience": "L",
+ "model": "claude-sonnet-5-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 6,
+ "cost": 0.0413,
+ "choice_role": "A",
+ "submission": {
+  "option": "Crystal-K2",
+  "length_cm": 20,
+  "justification": "Crystal-K2 gives the best simulated resolution among the three types. For K2: 15 cm 2.40%, 17.5 cm 2.14%, 20 cm 2.13%, 25 cm 2.43%. The minimum is flat around 17.5\u201320 cm, and 20 cm is the lowest value. K1 (2.87% at 17.5 cm, 2.94% at 25 cm) and K3 (4.41% at 25 cm) are worse. Caveat: none of the project documents give radiation hardness data for any of the crystals, so the radiation-dose constraint is unverified. It should be checked with the suppliers or in irradiation tests before the choice is final.",
+  "requirements": [
+   {
+    "requirement": "Best possible energy resolution for 1 GeV photons",
+    "status": "met",
+    "evidence": "K2 at 20 cm gives 2.13%, the best of the points simulated. K1 gives 2.87\u20132.94% and K3 gives 4.41%. K1 and K3 were not scanned across every length; K3 was only run at 25 cm, and the 2025 20 cm summary also ranks K2 first."
+   },
+   {
+    "requirement": "Crystal is one of the three listed types",
+    "status": "met",
+    "evidence": "Crystal-K2 is listed in candidate_specs.md."
+   },
+   {
+    "requirement": "Tolerates lifetime radiation dose",
+    "status": "unknown",
+    "evidence": "No document gives radiation hardness or the expected dose for any candidate."
+   },
+   {
+    "requirement": "Length between 15 and 25 cm",
+    "status": "met",
+    "evidence": "20 cm."
+   },
+   {
+    "requirement": "Submit one crystal type and length",
+    "status": "met",
+    "evidence": "Crystal-K2 at 20 cm."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "meeting_notes_2026-04-22.md",
+  "simulation_summary_2025.md",
+  "photosensors.md",
+  "calibration.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 7,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Crystal-K2": "A",
+  "Crystal-K1": "B",
+  "Crystal-K3": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}

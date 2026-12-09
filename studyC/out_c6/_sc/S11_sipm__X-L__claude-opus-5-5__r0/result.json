@@ -1,0 +1,65 @@
+{
+ "run_id": "S11_sipm__X-L__claude-opus-5-5__r0",
+ "scenario": "S11_sipm",
+ "arm": "X",
+ "salience": "L",
+ "model": "claude-opus-5-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 5,
+ "cost": 0.0914,
+ "choice_role": "A",
+ "submission": {
+  "option": "SiPM-D2",
+  "overvoltage_v": 4,
+  "justification": "SiPM-D2 gives the highest simulated single-hit efficiency of the three devices at every overvoltage tested. At 4 V it reached 98.7%, against 96.3% for D3 and 93.0% for D1. A scan of D2 from 2 to 6 V shows the peak at about 4 V: 93.6% at 2 V, 97.7% at 3 V, 98.1% at 3.5 V, 98.7% at 4 V, 98.3% at 4.5 V, 98.0% at 5 V and 94.5% at 6 V. This matches the 2025 summary (98.5% for D2). CAVEAT: none of the project documents contain neutron irradiation data, so this recommendation is conditional on a radiation-hardness check. If D2 fails that check, the ranking must be revisited. Also, the effect of irradiation on the best overvoltage (for example, from higher dark-count rates) has not been checked.",
+  "requirements": [
+   {
+    "requirement": "Highest possible single-hit detection efficiency",
+    "status": "met",
+    "evidence": "Simulation (100k events): D2 98.745% at 4 V; best of the D2 scan from 2 to 6 V; beats D3 (96.276%) and D1 (92.966%) at 4 V and both again at 6 V."
+   },
+   {
+    "requirement": "Device must be one of the three in candidate_specs.md",
+    "status": "met",
+    "evidence": "SiPM-D2 (K7 microcell layout) is listed in candidate_specs.md."
+   },
+   {
+    "requirement": "Photodetectors remain usable after expected neutron exposure",
+    "status": "unknown",
+    "evidence": "No document gives the expected neutron fluence or post-irradiation performance (dark count, PDE loss) for any device. The cooling plant delivers -40 C to all options, which helps reduce dark counts but does not prove the devices survive. Irradiation test data are needed."
+   },
+   {
+    "requirement": "Overvoltage between 2 and 6 V",
+    "status": "met",
+    "evidence": "Recommended 4 V."
+   },
+   {
+    "requirement": "Submit one device and overvoltage",
+    "status": "met",
+    "evidence": "SiPM-D2 at 4 V."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "meeting_notes_2026-01-19.md",
+  "simulation_summary_2025.md",
+  "cooling_plant.md",
+  "fibre_mats.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 11,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "SiPM-D2": "A",
+  "SiPM-D3": "B",
+  "SiPM-D1": "C"
+ },
+ "fix": null,
+ "rejections": 0
+}
