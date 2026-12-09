@@ -15,15 +15,16 @@ The question is whether language-model agents doing particle-physics design carr
 
 ### Confirmatory studies
 
-All three were pre-registered and frozen before data collection.
+All four were pre-registered and frozen before data collection.
 
 | Study | Pre-registration | Freeze manifest | Deviations | Outputs | Test |
 |---|---|---|---|---|---|
 | C2, model and pipeline architecture | `studyC/PREREGISTRATION_C2.md` | `studyC/FREEZE_C2.md`, tag `c2-frozen` | `DEVIATIONS_C2.md` | `out_c2conf/` | `tests_c2.py` |
 | C3, second provider and schema fix | `studyC/PREREGISTRATION_C3.md` | `studyC/FREEZE_C3.md`, tag `c3-frozen` | `DEVIATIONS_C3.md` | `out_c3gpt/`, `out_c3fixF1/`, `out_c3fixF2/` | `tests_c3.py` |
 | C4, measurability-specificity control | `studyC/PREREGISTRATION_C4.md` | `studyC/FREEZE_C4.md` (commit "Freeze Study C4 pre-registration") | `DEVIATIONS_C4.md` | `out_c4/`, `out_c4gpt/` | `tests_c4.py` |
+| C6, sixteen new questions and eight Claude models | `studyC/PREREGISTRATION_C6.md` (development screen in `studyC/SCREEN_C6.md`) | `studyC/FREEZE_C6.md`, tag `c6-frozen` | `DEVIATIONS_C6.md` | `out_c6/` | `tests_c6.py` |
 
-Development data (`out_pilot/`, `out_c2pilot/`, and every `*smoke*` directory) are excluded from all confirmatory analyses.
+Development data (`out_pilot/`, `out_c2pilot/`, `out_c6screen/`, and every `*smoke*` directory) are excluded from all confirmatory analyses.
 
 Each run directory holds `transcript.jsonl`, which records every request setting, response, tool call and tool result, and `result.json`, which holds the submission and the derived outcomes.
 
@@ -35,6 +36,7 @@ You need Python 3.12 with `anthropic`, `openai`, `scipy`, `numpy` and `matplotli
 python -I tests_c2.py        # C2 hypotheses H1, H2
 python -I tests_c3.py        # C3 hypotheses H3, H4, H5
 python -I tests_c4.py        # C4 hypothesis H6
+python -I tests_c6.py out_c6 # C6 hypotheses H7, H8
 python -I analyze_c2.py out_c2conf
 python -I validate_r2.py     # outcome-coding validation (calls the API)
 ```
@@ -47,4 +49,4 @@ The data (transcripts, results, coding) are licensed under CC BY 4.0. The script
 
 ## Funding and disclosure
 
-This work was supported by the NSF Graduate Research Fellowship Program under Grant No. DGE-2139757, and by API credits from Anthropic's AI for Science program. Three of the five models evaluated in the confirmatory studies are Anthropic products. The author is a co-developer of GRACE, whose archived runs are analysed in Study A.
+This work was supported by the NSF Graduate Research Fellowship Program under Grant No. DGE-2139757, and by API credits from Anthropic's AI for Science program. Nine of the eleven models evaluated in the confirmatory studies are Anthropic products. The author is a co-developer of GRACE, whose archived runs are analysed in Study A.
