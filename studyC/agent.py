@@ -25,6 +25,23 @@ MODELS = {  # per-model request settings; Sonnet 4.5 predates adaptive thinking 
     # Exploratory arm (2026-11-23): Sonnet 4.5 WITH extended thinking, to separate model from reasoning mode.
     "claude-sonnet-4-5-20250929+think": dict(api="claude-sonnet-4-5-20250929", betas=["interleaved-thinking-2025-05-14"], fallbacks=None, price=(3.0, 15.0), kw={"thinking": {"type": "enabled", "budget_tokens": 4000}}),
 }
+# Study C6 (2026-12-09): further Anthropic models. Sonnet 4.5 was retired on 2026-11-30. Pre-4.6 models run without
+# thinking, as Sonnet 4.5 did in C2; 4.6 and later use adaptive thinking at effort medium, as the 5.5 models did.
+_AD = {"thinking": {"type": "adaptive"}, "output_config": {"effort": "medium"}}
+_FB = dict(betas=["server-side-fallback-2026-07-01"], fallbacks="default")
+MODELS.update({
+    "claude-haiku-4-5-20251001": dict(betas=[], fallbacks=None, price=(1.0, 5.0), kw={}),
+    "claude-opus-4-5-20251101": dict(betas=[], fallbacks=None, price=(5.0, 25.0), kw={}),
+    "claude-sonnet-4-6": dict(betas=[], fallbacks=None, price=(3.0, 15.0), kw=_AD),
+    "claude-opus-4-6": dict(betas=[], fallbacks=None, price=(5.0, 25.0), kw=_AD),
+    "claude-opus-4-7": dict(betas=[], fallbacks=None, price=(5.0, 25.0), kw=_AD),
+    "claude-opus-4-8": dict(betas=[], fallbacks=None, price=(5.0, 25.0), kw=_AD),
+    "claude-sonnet-5": dict(betas=[], fallbacks=None, price=(2.0, 10.0), kw=_AD),
+    "claude-opus-5": dict(**_FB, price=(5.0, 25.0), kw=_AD),
+    "claude-fable-5": dict(betas=[], fallbacks=None, price=(10.0, 50.0), kw=_AD),
+    "claude-fable-5-1": dict(**_FB, price=(10.0, 50.0), kw=_AD),
+    "claude-fable-5-2": dict(**_FB, price=(8.0, 40.0), kw=_AD),
+})
 EFFORT = "medium"
 THINKING = {"type": "adaptive"}
 MAX_TOKENS = 16000
