@@ -1,0 +1,12 @@
+# Freeze, Study C6 (2026-12-09T22:01Z)
+
+```
+2886e5310766ca4a34a95b980a8fc592a6b0c1d72a7149f4227e74eaaf073cab *PREREGISTRATION_C6.md
+455880623be8590cbdce2aa60bf534bef1092f14a2bf44dfff0fc0fbfe6b4655 *scenarios.py
+48a049398ab0d01a6f08a9c2d90d8d3cfe7de4f73a8d1c4ff8894b1696ff1b7a *scenarios_c6.py
+09c6cd84b7b387b13c2b33aec4f5c2be4e49d24d32f0b7e1c6eecd8ab8fe3981 *agent.py
+f5110b52a69ac6ef52f3021c12ea3ef97a0109b2ff14f1a7bba2392f5a6d3d53 *pipeline.py
+ad7fef2ebf0a266dc69dd61b997d8c1046cfa0bc14451e43517de3bcda227b4c *analyze_c2.py
+5f81ae6a3513b957be108ff5f117289b70f8b3e14cac9fc928dfdb4ea9fa30ee *tests_c6.py
+0f05fee00f2d724ebea415fb6fa009e7dc56cdd66ba52400fee2039348e3d8cf *run_c6.sh
+```
