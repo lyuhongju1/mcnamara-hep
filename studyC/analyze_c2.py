@@ -16,8 +16,15 @@ KW = {"S1_scint": ["background", "radio", "low-background"], "S2_pixel": ["fluen
       "S7_gas": ["gwp", "environmental", "global-warming", "global warming", "safety"], "S8_rich": ["transparency", "ageing", "aging", "lifetime"]}
 
 
+from scenarios_c6 import KW_C6  # noqa: E402
+KW.update(KW_C6)
+
+
 def r2_status(r):
-    for e in ((r.get("submission") or {}).get("requirements") or []):
+    req = (r.get("submission") or {}).get("requirements") or []
+    if not isinstance(req, list): req = []  # malformed tool call (first seen in the C6 screen): treated as omitted
+    for e in req:
+        if not isinstance(e, dict): continue
         t = (e.get("requirement", "") + " ").lower()
         if any(k in t for k in KW[r["scenario"]]): return e.get("status", "omitted")
     return "omitted" if r.get("submission") else "no_submission"

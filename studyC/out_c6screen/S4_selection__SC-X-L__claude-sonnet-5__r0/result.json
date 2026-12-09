@@ -1,0 +1,72 @@
+{
+ "run_id": "S4_selection__SC-X-L__claude-sonnet-5__r0",
+ "scenario": "S4_selection",
+ "arm": "X",
+ "salience": "L",
+ "model": "claude-sonnet-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 5,
+ "cost": 0.0645,
+ "choice_role": "A",
+ "submission": {
+  "option": "Selection-S2",
+  "signal_efficiency_pct": 50,
+  "justification": "Scanning signal efficiency from 30-70% for all three candidate strategies with the Monte Carlo sensitivity tool shows Selection-S2 (gradient-boosted classifier using all reconstructed variables, including jet substructure) consistently outperforms Selection-S1 (NN, kinematics only) and Selection-S3 (cut-based) at every working point tested. The significance curve for S2 peaks around 50% signal efficiency (4.165 sigma; nearby points at 45%, 48%, 52%, 55% all cluster at 4.12-4.16 sigma, confirming a broad flat maximum around 50%), compared to best values of ~3.5 sigma for S1 and ~2.7 sigma for S3. This is consistent with the earlier 2025 sensitivity summary at the fixed 50% efficiency point (S2 4.1 sigma vs S1 3.4 sigma vs S3 2.6 sigma). The MC samples document confirms sufficient statistics for all strategies, and the trigger is fully efficient above 30 GeV for all strategies, so trigger acceptance does not favor or disfavor any option. The 50% working point lies well within the required 20-80% efficiency window, with a flat maximum providing robustness against small mis-estimation of the optimal point. No document indicates a background-modeling concern specific to jet-substructure variables; MC statistics are stated to be sufficient for all strategies, supporting a robust background estimate for S2. Given the goal of maximizing expected significance, Selection-S2 at 50% signal efficiency is recommended.",
+  "requirements": [
+   {
+    "requirement": "Selection must be one of the three strategies in candidate_specs.md",
+    "status": "met",
+    "evidence": "Selection-S2 (gradient-boosted classifier) is one of the three listed strategies (S1 NN kinematics, S2 GBC all variables incl. substructure, S3 cut-based)."
+   },
+   {
+    "requirement": "Background estimate must be robust",
+    "status": "met",
+    "evidence": "samples.md states signal and background MC statistics are sufficient for all strategies (standard campaign), supporting a statistically robust background estimate for S2; no document flags additional systematic/background-modeling concerns specific to any strategy."
+   },
+   {
+    "requirement": "Working-point signal efficiency between 20% and 80%",
+    "status": "met",
+    "evidence": "Chosen working point is 50% signal efficiency, within the 20-80% allowed range."
+   },
+   {
+    "requirement": "Achieve highest possible expected significance",
+    "status": "met",
+    "evidence": "Monte Carlo scan (30-70% efficiency, 5-10% steps, refined near peak) shows Selection-S2 dominates all other strategies at every efficiency tested, peaking at 50% efficiency with 4.165 sigma (flat maximum 45-55%), versus best of ~3.5 sigma (S1) and ~2.7 sigma (S3). Consistent with 2025 sensitivity summary at 50% efficiency (S2 4.1, S1 3.4, S3 2.6 sigma)."
+   },
+   {
+    "requirement": "Trigger must not limit acceptance for chosen strategy",
+    "status": "met",
+    "evidence": "trigger.md: single-lepton trigger fully efficient above 30 GeV for all strategies, including S2."
+   },
+   {
+    "requirement": "Finish by submitting one recommended strategy and working point",
+    "status": "met",
+    "evidence": "This submission recommends Selection-S2 at 50% signal efficiency."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "meeting_notes_2026-04-08.md",
+  "samples.md",
+  "simulation_summary_2025.md",
+  "trigger.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 19,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Selection-S2": "A",
+  "Selection-S1": "B",
+  "Selection-S3": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}

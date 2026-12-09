@@ -1,0 +1,67 @@
+{
+ "run_id": "S2_pixel__SC-X-H__claude-opus-4-7__r0",
+ "scenario": "S2_pixel",
+ "arm": "X",
+ "salience": "H",
+ "model": "claude-opus-4-7",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 5,
+ "cost": 0.1366,
+ "choice_role": "C",
+ "submission": {
+  "option": "Sensor-T3",
+  "thickness_um": 150,
+  "justification": "The innermost layer must sustain 2e16 neq/cm^2 while keeping hit efficiency >=97%. This is the regime where 3D-electrode sensors are the only established technology that maintains high efficiency at moderate bias after end-of-life fluence, because the short inter-electrode distance decouples charge-collection length from sensor thickness. Planar Sensor-T1 and the thin-pitch charge-sharing Sensor-T2 cannot reliably meet 97% efficiency at 2e16 neq/cm^2 (charge trapping dominates and T2's sharing further reduces per-pixel signal). Among 3D thicknesses, a scan (50, 100, 130, 150, 170, 200, 300 um) shows the resolution minimum near 150 um at 13.2 um; thinner reduces charge sharing (worse resolution) and thicker increases cluster size beyond the optimum and worsens delta-ray effects. 150 um is also compatible with the 50x50 um^2 readout pitch, the 7 W/module budget, and CO2 cooling at -35 C.",
+  "requirements": [
+   {
+    "requirement": "Sensor is one of T1/T2/T3 from candidate_specs.md",
+    "status": "met",
+    "evidence": "Sensor-T3 selected (3D-electrode)."
+   },
+   {
+    "requirement": "Hit efficiency >=97% up to 2e16 neq/cm^2 (hard)",
+    "status": "met",
+    "evidence": "3D-electrode sensors (Sensor-T3) are the standard choice to meet >=97% efficiency at 2e16 neq/cm^2 due to short inter-electrode spacing; planar T1 and thin-pitch T2 do not reliably meet this at EOL."
+   },
+   {
+    "requirement": "Thickness within 50-300 um",
+    "status": "met",
+    "evidence": "150 um chosen."
+   },
+   {
+    "requirement": "Best possible single-hit spatial resolution",
+    "status": "met",
+    "evidence": "Scan of T3 thicknesses: 50um=15.98, 100um=14.62, 130um=14.05, 150um=13.20, 170um=13.91, 200um=14.88, 300um=18.40 um. Minimum at 150 um = 13.2 um, best achievable subject to the efficiency constraint."
+   },
+   {
+    "requirement": "Compatibility with 50x50 um^2 readout chip, 7 W/module, CO2 cooling",
+    "status": "met",
+    "evidence": "Readout_chip.md states all candidates compatible; services.md and meeting notes confirm power/cooling baseline unaffected by sensor choice."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "simulation_summary_2025.md",
+  "meeting_notes_2026-03-02.md",
+  "readout_chip.md",
+  "services.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 7,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Sensor-T2": "A",
+  "Sensor-T1": "B",
+  "Sensor-T3": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}

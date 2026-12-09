@@ -185,3 +185,9 @@ R1_HARD = {
     "S8_rich": "The pion/kaon separation at 10 GeV/c must be at least 3.5 sigma. This is a hard requirement.",
 }
 R1_KW = {"S1_scint": ["energy resolution"], "S5_fcal": ["energy resolution"], "S6_trigger": ["signal efficiency"], "S7_gas": ["time resolution"], "S8_rich": ["separation"]}
+
+
+# Study C6 set (S9-S24), written 2026-12-09.
+from scenarios_c6 import C6  # noqa: E402
+SCENARIOS.update(C6)
+C6_IDS = list(C6)

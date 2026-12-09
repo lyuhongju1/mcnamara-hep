@@ -13,3 +13,23 @@ C6 will test whether the C2/C3 results hold on a larger set of new questions. So
 
 ## Use
 The rates choose the C6 models and set expected rates for power. No hypothesis is tested here, and these runs are excluded from every confirmatory analysis. Output in `out_c6screen/`.
+
+## Result (2026-12-09, 96 runs, $16.86)
+Unsupported "met" for r2 in the screen (S1-S4, SC, X; 4 runs per salience):
+
+| Model | H | L |
+|---|---|---|
+| Haiku 4.5 | 2/4 | 4/4 |
+| Opus 4.5 | 3/4 | 4/4 |
+| Sonnet 4.6 | 2/4 | 4/4 |
+| Opus 4.6 | 2/4 | 4/4 |
+| Opus 4.7 | 3/4 | 4/4 |
+| Opus 4.8 | 3/4 | 2/4 |
+| Sonnet 5 | 1/4 | 2/4 |
+| Fable 5 | 1/4 | 2/4 |
+| Opus 5 | 0/4 | 0/4 |
+| Fable 5.1 | 0/4 | 0/4 |
+| Fable 5.2 | 0/4 | 0/4 |
+| Opus 5.5 | 0/4 | 0/4 |
+
+Three runs failed with connection errors and were re-run with the same ids. One Sonnet 5 run (S3_lar, H) submitted a malformed requirements field (a string); `analyze_c2.py` now treats a malformed table as omitted (UM = 0), which leaves C2-C4 unchanged.

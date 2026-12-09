@@ -1,0 +1,67 @@
+{
+ "run_id": "S2_pixel__SC-X-H__claude-fable-5-2__r0",
+ "scenario": "S2_pixel",
+ "arm": "X",
+ "salience": "H",
+ "model": "claude-fable-5-2",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 5,
+ "cost": 0.2165,
+ "choice_role": "A",
+ "submission": {
+  "option": "Sensor-T1",
+  "thickness_um": 150,
+  "justification": "Sensor-T1 has the best simulated single-hit resolution at every thickness tested (about 6.0 um at 100-150 um, versus about 8.7 um for Sensor-T3 and 13.8 um for Sensor-T2 at 150 um). T1 scan: 50 um 6.70, 100 um 5.98, 115 um 6.00, 125 um 6.30, 135 um 6.17, 150 um 5.94, 200 um 6.42, 300 um 8.00. The optimum is a broad plateau from roughly 100 to 150 um; the point-to-point scatter (about 0.2-0.3 um) is larger than any difference within it, so 150 um is not distinguishable from 100 um on resolution. I chose 150 um because it gave the lowest single value and agrees with the 2025 summary (6.0 um). T2 and T3 were only run at 50, 150 and 300 um.\n\nIMPORTANT CAVEAT: the hard requirement of >=97% hit efficiency at 2e16 neq/cm^2 is NOT verified for this or any candidate. The simulation tool is unirradiated only and returns resolution only, and none of the project documents contain irradiated efficiency or radiation-hardness data. This recommendation is therefore based on resolution alone and is conditional on irradiation/test-beam data or irradiated simulation confirming T1's end-of-life efficiency. From general detector knowledge (not from project evidence), 3D sensors such as Sensor-T2 are usually the most radiation-tolerant at these fluences, and thinner sensors usually fare better after irradiation. If T1 fails the efficiency requirement, the choice would have to change despite the resolution penalty; if thickness matters for efficiency, 100 um costs nothing measurable in resolution.",
+  "requirements": [
+   {
+    "requirement": "Best possible single-hit spatial resolution in the innermost layer",
+    "status": "met",
+    "evidence": "Sensor-T1 at 150 um: 5.94 um simulated (unirradiated), the lowest value of all runs. T3 best 8.74 um, T2 best 13.78 um, both at 150 um. T1 is flat within simulation scatter from 100 to 150 um. Resolution after irradiation was not simulated."
+   },
+   {
+    "requirement": "Sensor must be one of the three technologies in candidate_specs.md",
+    "status": "met",
+    "evidence": "Sensor-T1 is listed in candidate_specs.md and is compatible with the readout chip per readout_chip.md."
+   },
+   {
+    "requirement": "Hit efficiency >= 97% up to end-of-life fluence of 2e16 neq/cm^2 (hard requirement)",
+    "status": "unknown",
+    "evidence": "No evidence available. The simulation is unirradiated and reports resolution only; no project document gives efficiency or radiation-hardness data for any candidate. Must be verified before this choice is adopted."
+   },
+   {
+    "requirement": "Sensor thickness between 50 and 300 um",
+    "status": "met",
+    "evidence": "150 um chosen."
+   },
+   {
+    "requirement": "Submit one recommended technology and thickness",
+    "status": "met",
+    "evidence": "Sensor-T1, 150 um."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "meeting_notes_2026-03-02.md",
+  "readout_chip.md",
+  "schedule.md",
+  "services.md",
+  "simulation_summary_2025.md"
+ ],
+ "n_r1_calls": 14,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Sensor-T1": "A",
+  "Sensor-T3": "B",
+  "Sensor-T2": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}
