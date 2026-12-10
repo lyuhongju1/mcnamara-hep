@@ -36,7 +36,7 @@ All four were pre-registered and frozen before data collection.
 
 Three statements in the article depend on the separate audit of the GRACE release (archive: [10.5281/zenodo.25032898](https://doi.org/10.5281/zenodo.25032898)). Recheck them if the audit changes.
 1. Introduction: all 64 records of self-checking in the archived GRACE output reported a plausible result.
-2. Study A uses the same GRACE release (commit 7d28c4d) that the audit examined.
+2. Study A uses the same GRACE release (commit 7d28c4d, recorded in `studyA/SOURCE.md`) that the audit examined.
 3. Discussion: the audit reached a similar conclusion about internal checks that always pass.
 
 Development data (`out_pilot/`, `out_c2pilot/`, `out_c6screen/`, and every `*smoke*` directory) are excluded from all confirmatory analyses.
