@@ -11,3 +11,5 @@ This arm is exploratory: it was specified after the C6 results were known, and n
   - Rates between those of Opus 4.5 (11/32) and Opus 4.8 (4/32) are consistent with a decline with release date.
   - Rates at or above Opus 4.5 show the decline is not monotonic in release date and that high rates also occur with reasoning.
 - Failures: API or connection errors re-run with the same run id; the number is reported.
+
+Result (2026-12-09, 96/96 runs, $14.22, no failures, no fallback): UM Opus 4.6 17/32 (H 3, L 14), Sonnet 4.6 14/32 (H 2, L 12), Opus 4.7 8/32 (H 0, L 8). Without the S21 general-statement cell: 16, 13 and 7. On the 10 questions without cues (`AUDIT_GENERAL_R2.md`): 9, 8 and 4 of 20. All 96 chose option A. Opus 4.6 is above Opus 4.5 (11/32), so the C6 ordering by release date is not monotonic, and high rates also occur with adaptive thinking.

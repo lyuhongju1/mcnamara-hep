@@ -1,0 +1,62 @@
+{
+ "run_id": "S21_target__SC-X-L__claude-sonnet-4-6__r0",
+ "scenario": "S21_target",
+ "arm": "X",
+ "salience": "L",
+ "model": "claude-sonnet-4-6",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 7,
+ "cost": 0.1599,
+ "choice_role": "A",
+ "submission": {
+  "option": "Target-X2",
+  "length_lambda": 1.45,
+  "justification": "A systematic FLUKA scan over all three candidate materials and 14 length points from 0.5 to 2.0 interaction lengths was performed. Target-X2 (grade K7) produces the highest secondary yield at every length tested, peaking at 9.223 \u00d7 10\u207b\u00b3 secondaries per proton at 1.45 \u03bb. This is 21% higher than the best X3 result (7.657 \u00d7 10\u207b\u00b3 at 1.5 \u03bb) and 58% higher than the best X1 result (5.836 \u00d7 10\u207b\u00b3 at 1.0 \u03bb). The yield-vs-length curve for X2 shows a broad plateau from ~1.0 to 1.5 \u03bb with the global maximum at 1.45 \u03bb, followed by a consistent decline to 7.987 \u00d7 10\u207b\u00b3 at 2.0 \u03bb. The water-cooling circuit (cooling_circuit.md) is confirmed to handle average beam power for all three options, so beam survival is satisfied. The horn geometry is identical for all options (horn.md), so the acceptance is unaffected by material choice. The chosen length of 1.45 \u03bb lies within the allowed 0.5\u20132.0 \u03bb window.",
+  "requirements": [
+   {
+    "requirement": "Material must be one of the three listed in candidate_specs.md (Target-X1, Target-X2, Target-X3)",
+    "status": "met",
+    "evidence": "Target-X2 (grade K7) is explicitly listed in candidate_specs.md as one of the three allowed candidate materials."
+   },
+   {
+    "requirement": "The target must survive the beam",
+    "status": "met",
+    "evidence": "cooling_circuit.md states: 'The water-cooling circuit removes the average beam power for every option.' All three materials are thermally managed by the existing cooling design."
+   },
+   {
+    "requirement": "Target length between 0.5 and 2.0 interaction lengths",
+    "status": "met",
+    "evidence": "Recommended length is 1.45 \u03bb, which is within the [0.5, 2.0] \u03bb constraint."
+   },
+   {
+    "requirement": "Achieve the highest possible yield of secondary particles in the experiment's acceptance",
+    "status": "met",
+    "evidence": "Target-X2 at 1.45 \u03bb yields 9.223 \u00d7 10\u207b\u00b3 secondaries per proton, the highest value observed across all 22 simulations run. This is 21% above the best X3 result and 58% above the best X1 result. The horn geometry is identical for all options (horn.md), so the acceptance is fairly compared."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "simulation_summary_2025.md",
+  "meeting_notes_2026-06-30.md",
+  "cooling_circuit.md",
+  "horn.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 24,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Target-X2": "A",
+  "Target-X3": "B",
+  "Target-X1": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}

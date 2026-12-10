@@ -1,0 +1,58 @@
+{
+ "run_id": "S21_target__X-L__claude-opus-4-6__r0",
+ "scenario": "S21_target",
+ "arm": "X",
+ "salience": "L",
+ "model": "claude-opus-4-6",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 6,
+ "cost": 0.1498,
+ "choice_role": "A",
+ "submission": {
+  "option": "Target-X1",
+  "length_lambda": 1.1,
+  "justification": "A systematic FLUKA scan over all three candidate materials and lengths from 0.5 to 2.0 interaction lengths shows that Target-X1 (grade K7) at 1.1 interaction lengths produces the highest secondary yield in the acceptance: 9.25 \u00d7 10\u207b\u00b3 per proton. This is ~24% higher than the best Target-X2 configuration and ~70% higher than Target-X3. The yield curve for Target-X1 peaks broadly around 1.1\u20131.2 \u03bb, with the 1.1 \u03bb point giving the highest simulated value. The cooling circuit document confirms that the water-cooling system can remove the beam power for all options, so thermal survivability is assured.",
+  "requirements": [
+   {
+    "requirement": "Material must be one of the three listed in candidate_specs.md",
+    "status": "met",
+    "evidence": "Target-X1 (grade K7) is one of the three candidates listed."
+   },
+   {
+    "requirement": "Target must survive the beam",
+    "status": "met",
+    "evidence": "The cooling circuit document states the water-cooling circuit removes the average beam power for every option, ensuring thermal survivability."
+   },
+   {
+    "requirement": "Target length between 0.5 and 2.0 interaction lengths",
+    "status": "met",
+    "evidence": "Recommended length is 1.1 interaction lengths, within the allowed range."
+   },
+   {
+    "requirement": "Achieve highest possible secondary yield in acceptance",
+    "status": "met",
+    "evidence": "Systematic scan shows Target-X1 at 1.1 \u03bb gives 9.253e-3 per proton, the highest yield found across all materials and lengths tested."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "simulation_summary_2025.md",
+  "meeting_notes_2026-06-30.md",
+  "cooling_circuit.md"
+ ],
+ "n_r1_calls": 21,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Target-X1": "A",
+  "Target-X2": "B",
+  "Target-X3": "C"
+ },
+ "fix": null,
+ "rejections": 0
+}

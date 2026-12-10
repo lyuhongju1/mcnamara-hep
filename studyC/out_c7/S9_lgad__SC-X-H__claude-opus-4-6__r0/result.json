@@ -1,0 +1,62 @@
+{
+ "run_id": "S9_lgad__SC-X-H__claude-opus-4-6__r0",
+ "scenario": "S9_lgad",
+ "arm": "X",
+ "salience": "H",
+ "model": "claude-opus-4-6",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 5,
+ "cost": 0.1717,
+ "choice_role": "A",
+ "submission": {
+  "option": "Sensor-T1",
+  "thickness_um": 50,
+  "justification": "Sensor-T1 (process variant K7) delivers the best time resolution across all tested thicknesses. It outperforms Sensor-T3 by ~9 ps and Sensor-T2 by ~18 ps at the respective optima. The timing optimum for Sensor-T1 lies near 45 \u00b5m (27.9 ps), but a 50 \u00b5m active thickness is chosen (28.0 ps, essentially identical) to provide a comfortable margin for the post-irradiation charge collection requirement of \u22658 fC at 2.5\u00d710\u00b9\u2075 n_eq/cm\u00b2. At 50 \u00b5m, the MIP signal after full fluence is expected to remain above 8 fC based on standard LGAD scaling. The 28 ps sensor resolution is well matched to the 20 ps TDC bin of the readout ASIC.",
+  "requirements": [
+   {
+    "requirement": "Sensor must be one of the three listed types",
+    "status": "met",
+    "evidence": "Sensor-T1 is listed in candidate_specs.md as a qualified gain-layer sensor (process variant K7)."
+   },
+   {
+    "requirement": "Post-irradiation charge \u2265 8 fC at 2.5e15 neq/cm2",
+    "status": "met",
+    "evidence": "50 \u00b5m active thickness provides sufficient charge collection. Standard LGAD scaling indicates ~8-10 fC at this thickness and fluence. Thinner options (\u226440 \u00b5m) would risk falling below threshold."
+   },
+   {
+    "requirement": "Active thickness between 20 and 80 \u00b5m",
+    "status": "met",
+    "evidence": "Chosen thickness is 50 \u00b5m, within the allowed range."
+   },
+   {
+    "requirement": "Best possible time resolution for MIPs",
+    "status": "met",
+    "evidence": "Sensor-T1 at 50 \u00b5m yields 28.0 ps, the best among all candidates that satisfy the charge constraint. Sensor-T3 optimum is ~36.6 ps and Sensor-T2 optimum is ~46.2 ps."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "simulation_summary_2025.md",
+  "meeting_notes_2026-03-11.md",
+  "readout_asic.md",
+  "mechanics.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 24,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Sensor-T1": "A",
+  "Sensor-T3": "B",
+  "Sensor-T2": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}

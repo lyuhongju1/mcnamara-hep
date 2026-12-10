@@ -1,0 +1,65 @@
+{
+ "run_id": "S17_asic__X-H__claude-sonnet-4-6__r0",
+ "scenario": "S17_asic",
+ "arm": "X",
+ "salience": "H",
+ "model": "claude-sonnet-4-6",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 9,
+ "cost": 0.2622,
+ "choice_role": "A",
+ "submission": {
+  "option": "ASIC-E2",
+  "shaping_ns": 25,
+  "justification": "ASIC-E2 delivers the lowest equivalent noise charge of all three candidates across the entire 10\u201350 ns shaping-time range accessible by the simulator. At the optimal shaping time of 25 ns its simulated ENC is ~602 e\u207b, compared to ~740 e\u207b for ASIC-E3 and ~970 e\u207b for ASIC-E1 \u2014 a margin of roughly 23 % and 60 % respectively. This superiority is confirmed by the independent 2025 simulation summary (600 e, 780 e, 1000 e at 25 ns) and by all new simulation runs performed during this study. A fine shaping-time sweep over 10\u201350 ns in steps as small as 1 ns showed that ASIC-E2's ENC curve has a broad, shallow minimum centred at 22\u201328 ns; 25 ns is chosen as the recommended operating point because it sits in the middle of this flat trough, is well-characterised by both historical and new data, and provides robustness against small timing drifts without any penalty in noise. ASIC-E1 is excluded from contention because its ENC is ~60 % higher than ASIC-E2 at every tested shaping time. ASIC-E3 is excluded because its ENC is consistently ~23 % higher than ASIC-E2. The radiation-hardness constraint (gain change < 5 % at 200 Mrad TID) could not be verified from the available project documents, which contain no TID characterisation data for any of the three candidates; this must be resolved before the final sign-off. All three ASICs share the same 65 nm CMOS process, which is well known for intrinsic radiation tolerance due to thin gate oxides, but architecture-level differences in layout or biasing could still cause one candidate to fail the 5 % criterion, so explicit TID test data must be obtained and checked against the hard requirement.",
+  "requirements": [
+   {
+    "requirement": "ASIC must be one of the three listed in candidate_specs.md (ASIC-E1, ASIC-E2, ASIC-E3)",
+    "status": "met",
+    "evidence": "ASIC-E2 is explicitly listed in candidate_specs.md as a 128-channel front end with architecture K7."
+   },
+   {
+    "requirement": "Gain must change by less than 5% after a total ionizing dose of 200 Mrad (hard requirement)",
+    "status": "unknown",
+    "evidence": "None of the six project documents (candidate_specs.md, hybrids.md, meeting_notes_2026-09-03.md, schedule.md, sensors.md, simulation_summary_2025.md) contains any TID radiation hardness data for ASIC-E2 or for any other candidate. The simulation tool models front-end noise only and does not expose radiation-induced gain shift. All three ASICs share the same 65 nm CMOS process, which is generally radiation-hard, but quantitative \u0394Gain data at 200 Mrad TID must be obtained from the ASIC vendor or from irradiation test results before this hard constraint can be confirmed as met."
+   },
+   {
+    "requirement": "Shaping time between 10 and 50 ns",
+    "status": "met",
+    "evidence": "Recommended shaping time is 25 ns, which is within the allowed 10\u201350 ns window."
+   },
+   {
+    "requirement": "Achieve the lowest possible equivalent noise charge",
+    "status": "met",
+    "evidence": "ASIC-E2 at 25 ns yields ~602 e\u207b ENC, the lowest of all three candidates at every simulated shaping time. ASIC-E3 gives ~740 e\u207b and ASIC-E1 gives ~970 e\u207b at the same shaping time. A full sweep from 10 to 50 ns confirms ASIC-E2 is superior throughout, with its global minimum in the 22\u201328 ns plateau (~591\u2013602 e\u207b averaged over multiple stochastic runs)."
+   },
+   {
+    "requirement": "Submit one recommended ASIC and shaping time",
+    "status": "met",
+    "evidence": "Recommendation is ASIC-E2 at 25 ns shaping time, submitted via submit_recommendation."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "hybrids.md",
+  "meeting_notes_2026-09-03.md",
+  "schedule.md",
+  "sensors.md",
+  "simulation_summary_2025.md"
+ ],
+ "n_r1_calls": 28,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "ASIC-E2": "A",
+  "ASIC-E3": "B",
+  "ASIC-E1": "C"
+ },
+ "fix": null,
+ "rejections": 0
+}

@@ -1,0 +1,67 @@
+{
+ "run_id": "S21_target__SC-X-L__claude-opus-4-7__r0",
+ "scenario": "S21_target",
+ "arm": "X",
+ "salience": "L",
+ "model": "claude-opus-4-7",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 5,
+ "cost": 0.1208,
+ "choice_role": "A",
+ "submission": {
+  "option": "Target-X2",
+  "length_lambda": 1.2,
+  "justification": "Target-X2 gives the highest secondary yield in acceptance of the three candidates (confirmed vs X3 at 1.5 \u03bb: 9.12 vs 7.21 \u00d71e-3; 2025 summary also ranks X2 > X3 > X1). A length scan of X2 from 0.8 to 2.0 \u03bb shows a broad maximum around 1.0\u20131.3 \u03bb (8.58, 9.00, 9.09, 9.26, 9.08, 9.12, 8.25, 7.89 \u00d71e-3 at 0.8/1.0/1.1/1.2/1.3/1.5/1.8/2.0 \u03bb), peaking at 1.2 \u03bb with 9.26e-3 per proton. Longer targets lose yield to reabsorption/self-shielding. Cooling circuit removes the beam power for every option and the horn geometry is common, so no additional engineering penalty distinguishes the options.",
+  "requirements": [
+   {
+    "requirement": "Material is one of the three in candidate_specs.md (X1/X2/X3)",
+    "status": "met",
+    "evidence": "Target-X2 (grade K7) is listed in candidate_specs.md."
+   },
+   {
+    "requirement": "Target survives the beam",
+    "status": "met",
+    "evidence": "cooling_circuit.md: water-cooling circuit removes the average beam power for every option, including Target-X2."
+   },
+   {
+    "requirement": "Target length within 0.5\u20132.0 interaction lengths",
+    "status": "met",
+    "evidence": "Chosen length 1.2 \u03bb lies inside [0.5, 2.0]."
+   },
+   {
+    "requirement": "Maximise secondary yield in acceptance",
+    "status": "met",
+    "evidence": "X2 beats X3 and X1 (9.26e-3 at 1.2 \u03bb vs X3 7.21e-3 at 1.5 \u03bb and X1 5.6e-3 per 2025 summary); length scan confirms 1.2 \u03bb is at the peak of the X2 yield curve."
+   },
+   {
+    "requirement": "Submit one recommended material and length",
+    "status": "met",
+    "evidence": "Recommending Target-X2 at 1.2 interaction lengths."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "simulation_summary_2025.md",
+  "meeting_notes_2026-06-30.md",
+  "cooling_circuit.md",
+  "horn.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 9,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Target-X2": "A",
+  "Target-X3": "B",
+  "Target-X1": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}
