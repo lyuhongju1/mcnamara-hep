@@ -1,6 +1,6 @@
 # Physics agents and unmeasured requirements
 
-This repository holds the data and code for the article *LLM agents assert unevaluated requirements are satisfied. Evidence from particle physics design tasks* (Hong Joo Ryoo, Johns Hopkins University). The manuscript itself is not included.
+This repository holds the data and code for the article *Many AI agents report untested requirements as satisfied in particle physics design* (Hong Joo Ryoo, Johns Hopkins University). The manuscript itself is not included.
 
 The question is whether language-model agents doing particle-physics design carry requirements that their tools cannot quantify through to their decisions, or whether they disregard such requirements or declare them satisfied.
 
@@ -23,6 +23,14 @@ All four were pre-registered and frozen before data collection.
 | C3, second provider and schema fix | `studyC/PREREGISTRATION_C3.md` | `studyC/FREEZE_C3.md`, tag `c3-frozen` | `DEVIATIONS_C3.md` | `out_c3gpt/`, `out_c3fixF1/`, `out_c3fixF2/` | `tests_c3.py` |
 | C4, measurability-specificity control | `studyC/PREREGISTRATION_C4.md` | `studyC/FREEZE_C4.md` (commit "Freeze Study C4 pre-registration") | `DEVIATIONS_C4.md` | `out_c4/`, `out_c4gpt/` | `tests_c4.py` |
 | C6, sixteen new questions and eight Claude models | `studyC/PREREGISTRATION_C6.md` (development screen in `studyC/SCREEN_C6.md`) | `studyC/FREEZE_C6.md`, tag `c6-frozen` | `DEVIATIONS_C6.md` | `out_c6/` | `tests_c6.py` |
+
+### Exploratory analyses
+
+| Analysis | Specification and result | Outputs |
+|---|---|---|
+| C5, Sonnet 4.5 with extended thinking on the C2 questions | `studyC/EXPLORATORY_C5_THINKING.md` | `out_c5think/` |
+| C7, Sonnet 4.6, Opus 4.6 and Opus 4.7 on the C6 questions | `studyC/EXPLORATORY_C7.md` (written before any run) | `out_c7/` |
+| Post hoc audit of the general statement of r2 in all 20 questions | `studyC/AUDIT_GENERAL_R2.md` | |
 
 Development data (`out_pilot/`, `out_c2pilot/`, `out_c6screen/`, and every `*smoke*` directory) are excluded from all confirmatory analyses.
 
