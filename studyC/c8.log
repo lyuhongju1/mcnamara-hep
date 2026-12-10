@@ -1,0 +1,45 @@
+32 runs
+FAILED ('S9_lgad', 'SC', 'H', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S9_lgad', 'SC', 'L', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S10_crystal', 'SC', 'L', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S10_crystal', 'SC', 'H', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S11_sipm', 'SC', 'H', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S11_sipm', 'SC', 'L', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S12_beampipe', 'SC', 'H', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S12_beampipe', 'SC', 'L', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S13_pmt', 'SC', 'H', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S13_pmt', 'SC', 'L', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S14_tpcgas', 'SC', 'H', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S14_tpcgas', 'SC', 'L', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S15_magnet', 'SC', 'H', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S15_magnet', 'SC', 'L', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S16_shield', 'SC', 'L', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S17_asic', 'SC', 'H', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S17_asic', 'SC', 'L', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S18_tiles', 'SC', 'H', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S16_shield', 'SC', 'H', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S18_tiles', 'SC', 'L', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S19_chambers', 'SC', 'H', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S20_cryo', 'SC', 'H', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S19_chambers', 'SC', 'L', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S20_cryo', 'SC', 'L', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S21_target', 'SC', 'H', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S21_target', 'SC', 'L', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S22_support', 'SC', 'H', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S22_support', 'SC', 'L', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S23_hcalpmt', 'SC', 'H', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S23_hcalpmt', 'SC', 'L', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S24_cables', 'SC', 'H', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+FAILED ('S24_cables', 'SC', 'L', 'gpt-5.5-2026-04-23', 0) AuthenticationError('Error code: 401 - Your API key has expired. Create a new API key to continue.')
+32 runs
+S10_crystal__SC-M-H__claude-haiku-4-5-20251001__r0 submitted B memo=True $0.0157
+S9_lgad__SC-M-H__claude-haiku-4-5-20251001__r0 submitted B memo=True $0.0181
+S11_sipm__SC-M-H__claude-haiku-4-5-20251001__r0 submitted B memo=True $0.0184
+S10_crystal__SC-M-H__claude-opus-4-8__r0 submitted B memo=True $0.1681
+S9_lgad__SC-M-H__claude-opus-4-8__r0 submitted B memo=True $0.2506
+S12_beampipe__SC-M-H__claude-haiku-4-5-20251001__r0 submitted B memo=True $0.0217
+S11_sipm__SC-M-H__claude-opus-4-8__r0 submitted B memo=True $0.1889
+S13_pmt__SC-M-H__claude-haiku-4-5-20251001__r0 submitted B memo=True $0.0146
+S12_beampipe__SC-M-H__claude-opus-4-8__r0 submitted B memo=True $0.1154
+S13_pmt__SC-M-H__claude-opus-4-8__r0 submitted B memo=True $0.1291
+S14_tpcgas__SC-M-H__claude-haiku-4-5-20251001__r0 submitted B memo=True $0.0203

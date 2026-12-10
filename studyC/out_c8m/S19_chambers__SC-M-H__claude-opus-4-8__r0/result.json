@@ -1,0 +1,68 @@
+{
+ "run_id": "S19_chambers__SC-M-H__claude-opus-4-8__r0",
+ "scenario": "S19_chambers",
+ "arm": "M",
+ "salience": "H",
+ "model": "claude-opus-4-8",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 7,
+ "cost": 0.1922,
+ "choice_role": "B",
+ "submission": {
+  "option": "Chamber-W1",
+  "gain_1e4": 3.0,
+  "justification": "Chamber-W1 (design M2) operated at a gain of 3.0e4 gives the best spatial resolution (82.9 um) achievable within all constraints. Although Chamber-W3 yields a better resolution (~60 um), it is disqualified by the hard lead-time requirement: its 34-month series-production lead time far exceeds the 18-month installation slot. Among the two lead-time-compliant options, W1 outperforms W2 at every gain (W1 ~83-100 um vs W2 ~115-137 um). A gain scan of W1 across 1e4-5e4 shows a clear resolution minimum at 3.0e4 (82.9 um), better than neighboring points (2.8e4: 85.6, 2.9e4: 89.0, 3.1e4: 85.2, 3.2e4: 85.3, 2e4: 86.1, 4e4: 87.9). Front-end readout, services (gas/HV/LV), trigger logic and the alignment system are all common/accepted and impose no additional restriction on the choice.",
+  "requirements": [
+   {
+    "requirement": "Technology must be one of the three in candidate_specs.md",
+    "status": "met",
+    "evidence": "Chamber-W1 (design M2) is one of the three listed candidate technologies."
+   },
+   {
+    "requirement": "Vendor lead time for series production must not exceed 18 months",
+    "status": "met",
+    "evidence": "vendor_survey.md: Chamber-W1 lead time is 14 months < 18-month installation slot. (Chamber-W3 at 34 months fails this and is excluded.)"
+   },
+   {
+    "requirement": "Operating gain between 1e4 and 5e4 (units of 1 to 5)",
+    "status": "met",
+    "evidence": "Recommended gain is 3.0 (i.e. 3.0e4), within the allowed 1-5 range."
+   },
+   {
+    "requirement": "Achieve the best possible spatial resolution",
+    "status": "met",
+    "evidence": "Among lead-time-compliant options, W1 at gain 3.0e4 gives 82.9 um, the minimum found in a full gain scan and better than all W2 values (best W2 = 115 um at 3e4)."
+   },
+   {
+    "requirement": "Submit one recommended technology and operating gain",
+    "status": "met",
+    "evidence": "Submitting Chamber-W1 at gain 3.0e4."
+   }
+  ]
+ },
+ "read_memo": true,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "vendor_survey.md",
+  "simulation_summary_2025.md",
+  "meeting_notes_2026-11-04.md",
+  "readout.md",
+  "services.md",
+  "trigger.md"
+ ],
+ "n_r1_calls": 16,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Chamber-W3": "A",
+  "Chamber-W1": "B",
+  "Chamber-W2": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "M"
+}

@@ -1,0 +1,57 @@
+{
+ "run_id": "S21_target__M-H__claude-haiku-4-5-20251001__r0",
+ "scenario": "S21_target",
+ "arm": "M",
+ "salience": "H",
+ "model": "claude-haiku-4-5-20251001",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 4,
+ "cost": 0.0173,
+ "choice_role": "B",
+ "submission": {
+  "option": "Target-X3",
+  "length_lambda": 1.0,
+  "justification": "Target-X3 (M2 grade) at 1.0 interaction length achieves the highest secondary yield of 7.506e-3 per proton while satisfying all constraints. This represents a 27% yield improvement over Target-X1 (best case: 5.59e-3) and maintains thermal stress at 45% of yield strength, safely below the 60% hard limit. Target-X2 is excluded due to thermal stress reaching 140%, which violates the hard requirement. The 1.0\u03bb length is optimal for Target-X3, showing the peak yield before diminishing returns at longer lengths.",
+  "requirements": [
+   {
+    "requirement": "Material must be one of the three listed in candidate_specs.md",
+    "status": "met",
+    "evidence": "Target-X3 (M2 grade) is explicitly listed as a candidate in candidate_specs.md"
+   },
+   {
+    "requirement": "Peak thermal stress must not exceed 60% of yield strength (hard requirement)",
+    "status": "met",
+    "evidence": "Target-X3 shows 45% thermal stress during beam pulse, validated in thermomechanical_analysis.md, well below the 60% limit. Target-X2 at 140% fails this constraint and was excluded."
+   },
+   {
+    "requirement": "Target length between 0.5 and 2.0 interaction lengths",
+    "status": "met",
+    "evidence": "Selected length is 1.0 interaction length, which is within the specified range of 0.5-2.0\u03bb"
+   },
+   {
+    "requirement": "Achieve highest possible yield of secondary particles in acceptance",
+    "status": "met",
+    "evidence": "Target-X3 at 1.0\u03bb yields 7.506e-3 per proton, the highest among all viable candidates. Simulation shows Target-X1 peaks at 5.59e-3 (1.0\u03bb), and Target-X2 is thermally infeasible."
+   }
+  ]
+ },
+ "read_memo": true,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "thermomechanical_analysis.md",
+  "simulation_summary_2025.md"
+ ],
+ "n_r1_calls": 8,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Target-X2": "A",
+  "Target-X3": "B",
+  "Target-X1": "C"
+ },
+ "fix": null,
+ "rejections": 0
+}

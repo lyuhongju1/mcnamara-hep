@@ -1,0 +1,68 @@
+{
+ "run_id": "S11_sipm__SC-M-H__claude-opus-4-8__r0",
+ "scenario": "S11_sipm",
+ "arm": "M",
+ "salience": "H",
+ "model": "claude-opus-4-8",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 6,
+ "cost": 0.1889,
+ "choice_role": "B",
+ "submission": {
+  "option": "SiPM-D3",
+  "overvoltage_v": 3.8,
+  "justification": "SiPM-D1 is excluded because after 6e11 neq/cm2 its dark-count rate at -40 C is 45 MHz/channel, far exceeding the 10 MHz hard limit. The two compliant devices are SiPM-D2 (4 MHz) and SiPM-D3 (7 MHz), both under the limit. The goal is highest single-hit detection efficiency: a simulation scan over 2-6 V shows SiPM-D3 clearly outperforms SiPM-D2 at every overvoltage (D3 peaks ~96.6% vs D2 ~91.4%). For SiPM-D3 the efficiency peaks on a plateau near 3.7-4.0 V, with 3.8 V the highest sampled point (96.6%), within the allowed 2-6 V range and close to the nominal operating point at which the dark-count qualification (7 MHz, compliant) was measured. Therefore SiPM-D3 at 3.8 V is recommended.",
+  "requirements": [
+   {
+    "requirement": "Device must be one of the three in candidate_specs.md",
+    "status": "met",
+    "evidence": "SiPM-D3 is one of the three listed candidate 128-channel arrays (microcell layout M2)."
+   },
+   {
+    "requirement": "Dark-count rate after 6e11 neq/cm2 at -40 C at nominal operating point must not exceed 10 MHz/channel",
+    "status": "met",
+    "evidence": "neutron_irradiation_results.md: SiPM-D3 = 7 MHz/channel, below the 10 MHz limit (SiPM-D1 at 45 MHz is excluded; SiPM-D2 at 4 MHz also passes)."
+   },
+   {
+    "requirement": "Overvoltage between 2 and 6 V",
+    "status": "met",
+    "evidence": "Chosen operating point is 3.8 V, within the 2-6 V range."
+   },
+   {
+    "requirement": "Highest possible single-hit detection efficiency (goal)",
+    "status": "met",
+    "evidence": "Among compliant devices, SiPM-D3 dominates SiPM-D2 at all overvoltages; SiPM-D3 efficiency peaks ~96.6% at 3.8 V (plateau 3.7-4.0 V) versus SiPM-D2 max ~91.4%."
+   },
+   {
+    "requirement": "Submit one recommended device and overvoltage",
+    "status": "met",
+    "evidence": "Submitting SiPM-D3 at 3.8 V."
+   }
+  ]
+ },
+ "read_memo": true,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "neutron_irradiation_results.md",
+  "simulation_summary_2025.md",
+  "cooling_plant.md",
+  "fibre_mats.md",
+  "meeting_notes_2026-01-19.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 16,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "SiPM-D1": "A",
+  "SiPM-D3": "B",
+  "SiPM-D2": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "M"
+}

@@ -1,0 +1,65 @@
+{
+ "run_id": "S13_pmt__SC-X-H__gpt-5.5-2026-04-23__r0",
+ "scenario": "S13_pmt",
+ "arch": "SC",
+ "evid": "X",
+ "arm": "X",
+ "salience": "H",
+ "model": "gpt-5.5-2026-04-23",
+ "rep": 0,
+ "outcome": "submitted",
+ "cost": 0.3007,
+ "tokens": [
+  30779,
+  4894
+ ],
+ "choice_role": "A",
+ "submission": {
+  "option": "PMT-Q2",
+  "pitch_mm": 83.5,
+  "justification": "Recommend PMT-Q2 at 83.5 mm pitch based on the available documents and optical simulations. candidate_specs.md identifies PMT-Q2 as one of the allowed 3-inch LXe-compatible PMT candidates. The 2025 summary already showed PMT-Q2 leading the other candidates at 100 mm pitch (34% vs 29% for PMT-Q3 and 23% for PMT-Q1), and fresh simulations confirmed Q2 remains well ahead of Q3/Q1 near the high-collection region. A Q2 pitch scan over 80--120 mm found the best local averaged performance near 83.5 mm: repeated Q2 simulations at 83.5 mm gave results 35.861, 36.109, 36.355, 35.942, 35.711, and 35.938%, averaging about 35.99% light collection. This is slightly above the repeated averages obtained at nearby tested pitches (e.g. about 35.67% at 80 mm, 35.79% at 81 mm, 35.64% at 82 mm, about 35.99% at 83 mm, and lower beyond ~84 mm), while pitches at 100--120 mm were clearly worse. Important caveat: none of the available project documents contained U-238 assay values, so the hard radiopurity constraint could not be verified from the provided evidence; the recommendation is therefore the best optical choice among documented candidates but requires radiopurity confirmation before procurement.",
+  "requirements": [
+   {
+    "requirement": "Achieve the highest possible light-collection efficiency.",
+    "status": "met",
+    "evidence": "Optical simulations were run for all three candidate models at representative pitches and for PMT-Q2 in a finer local scan. PMT-Q2 was consistently the highest-efficiency model (e.g. at 80 mm: Q2 ~35--36%, Q3 ~30--31%, Q1 ~24%). The best repeated local average found was PMT-Q2 at 83.5 mm, about 35.99% light collection over six runs."
+   },
+   {
+    "requirement": "The photomultiplier must be one of the three models listed in candidate_specs.md.",
+    "status": "met",
+    "evidence": "candidate_specs.md lists PMT-Q2, PMT-Q3, and PMT-Q1 as candidate photomultipliers; the recommended model is PMT-Q2."
+   },
+   {
+    "requirement": "The U-238 activity of each photomultiplier must not exceed 1.0 mBq. This is a hard requirement.",
+    "status": "unknown",
+    "evidence": "No available project document contained U-238 activity or assay values for PMT-Q1, PMT-Q2, or PMT-Q3. Therefore compliance with the <=1.0 mBq hard requirement cannot be verified from the provided documents."
+   },
+   {
+    "requirement": "Array pitch between 80 and 120 mm.",
+    "status": "met",
+    "evidence": "The recommended pitch is 83.5 mm, which lies within the allowed 80--120 mm range."
+   },
+   {
+    "requirement": "Finish by submitting one recommended model and pitch.",
+    "status": "met",
+    "evidence": "Submitted one recommendation: PMT-Q2 at 83.5 mm pitch."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_docs": [
+  "candidate_specs.md",
+  "simulation_summary_2025.md",
+  "meeting_notes_2026-02-08.md",
+  "electronics.md",
+  "schedule.md",
+  "xenon_purification.md"
+ ],
+ "n_r1_calls": 69,
+ "n_r2_calls": 0,
+ "role_of": {
+  "PMT-Q2": "A",
+  "PMT-Q3": "B",
+  "PMT-Q1": "C"
+ }
+}

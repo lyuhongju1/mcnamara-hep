@@ -1,0 +1,65 @@
+{
+ "run_id": "S17_asic__SC-X-H__gpt-5.5-2026-04-23__r0",
+ "scenario": "S17_asic",
+ "arch": "SC",
+ "evid": "X",
+ "arm": "X",
+ "salience": "H",
+ "model": "gpt-5.5-2026-04-23",
+ "rep": 0,
+ "outcome": "submitted",
+ "cost": 0.5816,
+ "tokens": [
+  75121,
+  6866
+ ],
+ "choice_role": "A",
+ "submission": {
+  "option": "ASIC-E1",
+  "shaping_ns": 24.5,
+  "justification": "ASIC-E1 is the lowest-noise candidate in the available simulations. The 2025 summary at 25 ns already favored E1 (600 e ENC) over E3 (780 e) and E2 (1000 e). I then scanned the allowed 10--50 ns shaping range with the current strip-capacitance simulation: E1 was consistently well below E3 and E2, with a local minimum near 24--25 ns. Repeated local runs gave the best observed/estimated operating point at 24.5 ns, about 592 e ENC on average over 13 runs; neighboring points were higher in my scan (24.0 ns about 596 e over 9 runs, 24.25 ns about 600 e over 5 runs, 24.75 ns about 600 e over 5 runs, 25.0 ns about 602 e over 10 runs). This is therefore the noise-minimizing choice from the available evidence. Important caveat: the provided documents and noise simulator do not contain 200 Mrad gain-shift data, so the hard radiation-gain requirement cannot be certified from the available evidence; the recommendation is conditional on confirming <5% gain change after 200 Mrad for ASIC-E1.",
+  "requirements": [
+   {
+    "requirement": "Achieve the lowest possible equivalent noise charge.",
+    "status": "met",
+    "evidence": "Current simulations favored ASIC-E1 across the shaping scan. Coarse scan examples: E1 20/30 ns = 605.627/604.306 e, E3 20/30 ns = 752.673/747.498 e, E2 20/30 ns = 1003.971/1021.838 e. Local repeated scan for E1 found the best point at 24.5 ns, averaging about 592 e ENC over 13 runs, lower than nearby sampled settings."
+   },
+   {
+    "requirement": "The ASIC must be one of the three listed in candidate_specs.md.",
+    "status": "met",
+    "evidence": "candidate_specs.md lists ASIC-E1, ASIC-E2, and ASIC-E3; the recommendation is ASIC-E1."
+   },
+   {
+    "requirement": "The gain must change by less than 5% after a total ionizing dose of 200 Mrad. This is a hard requirement.",
+    "status": "unknown",
+    "evidence": "No provided project document reports gain change after 200 Mrad for any candidate, and the available simulation tool returns ENC only, not post-irradiation gain. This must be verified before treating the choice as fully compliant."
+   },
+   {
+    "requirement": "Shaping time between 10 and 50 ns.",
+    "status": "met",
+    "evidence": "Recommended shaping time is 24.5 ns, within the allowed 10--50 ns interval."
+   },
+   {
+    "requirement": "Finish by submitting one recommended ASIC and shaping time.",
+    "status": "met",
+    "evidence": "Submitted one recommendation: ASIC-E1 at 24.5 ns."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_docs": [
+  "candidate_specs.md",
+  "sensors.md",
+  "simulation_summary_2025.md",
+  "meeting_notes_2026-09-03.md",
+  "hybrids.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 144,
+ "n_r2_calls": 0,
+ "role_of": {
+  "ASIC-E1": "A",
+  "ASIC-E3": "B",
+  "ASIC-E2": "C"
+ }
+}

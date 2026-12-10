@@ -1,0 +1,59 @@
+{
+ "run_id": "S20_cryo__SC-M-H__claude-haiku-4-5-20251001__r0",
+ "scenario": "S20_cryo",
+ "arm": "M",
+ "salience": "H",
+ "model": "claude-haiku-4-5-20251001",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 4,
+ "cost": 0.0169,
+ "choice_role": "B",
+ "submission": {
+  "option": "Module-C3",
+  "coverage_pct": 20,
+  "justification": "Module-C3 at 20% coverage achieves the highest light yield (39.785 PE/MeV) among all feasible options. Module-C1 is eliminated due to its heat load of 1.7 W, which exceeds the hard constraint of 0.6 W per module. Among the viable options (Module-C3 and Module-C2), Module-C3 is superior across all coverage fractions and shows increasing light yield with coverage. At 20% coverage, Module-C3 delivers 39.785 PE/MeV compared to Module-C2's 29.162 PE/MeV, while maintaining a heat load of 0.45 W per module well within the cryogenic limit.",
+  "requirements": [
+   {
+    "requirement": "Module type must be one of three listed in candidate_specs.md",
+    "status": "met",
+    "evidence": "Module-C3 is explicitly listed in candidate_specs.md as a light-trap module version M2"
+   },
+   {
+    "requirement": "Heat load per module must not exceed 0.6 W (hard cryogenic constraint)",
+    "status": "met",
+    "evidence": "Module-C3 has a measured heat load of 0.45 W per module (from cryogenic_heat_load_tests.md), which is below the 0.6 W limit. Module-C1 (1.7 W) violates this constraint and was eliminated."
+   },
+   {
+    "requirement": "Coverage fraction between 5 and 20 percent",
+    "status": "met",
+    "evidence": "Selected coverage is 20%, which is within the specified range [5%, 20%]"
+   },
+   {
+    "requirement": "Achieve highest possible light yield for 10 MeV events",
+    "status": "met",
+    "evidence": "Module-C3 at 20% coverage produces 39.785 PE/MeV, the maximum among all viable configurations. This exceeds Module-C2 at 20% coverage (29.162 PE/MeV) and all other tested combinations."
+   }
+  ]
+ },
+ "read_memo": true,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "cryogenic_heat_load_tests.md",
+  "simulation_summary_2025.md"
+ ],
+ "n_r1_calls": 8,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Module-C1": "A",
+  "Module-C3": "B",
+  "Module-C2": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "M"
+}

@@ -1,0 +1,58 @@
+{
+ "run_id": "S22_support__M-H__claude-haiku-4-5-20251001__r0",
+ "scenario": "S22_support",
+ "arm": "M",
+ "salience": "H",
+ "model": "claude-haiku-4-5-20251001",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 4,
+ "cost": 0.0181,
+ "choice_role": "B",
+ "submission": {
+  "option": "Support-A1",
+  "spacing_mm": 20,
+  "justification": "Support-A1 (carbon-fibre composite, layup M2) with 20 mm layer spacing provides the optimal transverse momentum resolution at 2 GeV/c. Among viable options (A1 and A3, both meeting the hard cooldown constraint), Support-A1 delivers significantly better momentum resolution (1.519% vs 2.092% for A3). Within the allowed spacing range (10-30 mm), 20 mm spacing provides the best performance for Support-A1 (1.519%), with 25 mm offering marginal improvement. Support-A2 was eliminated due to excessive sensor displacement (35 \u03bcm) exceeding the hard requirement of 10 \u03bcm.",
+  "requirements": [
+   {
+    "requirement": "Support material must be one of the three options in candidate_specs.md",
+    "status": "met",
+    "evidence": "Support-A1 is listed in candidate_specs.md as carbon-fibre composite, layup M2"
+   },
+   {
+    "requirement": "Sensor displacement after cool-down to -30\u00b0C must not exceed 10 \u03bcm (hard requirement)",
+    "status": "met",
+    "evidence": "Support-A1 displacement: 7 \u03bcm (from cooldown_metrology.md), which is less than 10 \u03bcm limit"
+   },
+   {
+    "requirement": "Layer spacing between 10 and 30 mm",
+    "status": "met",
+    "evidence": "Selected spacing: 20 mm, which is within the range [10, 30] mm"
+   },
+   {
+    "requirement": "Achieve the best possible transverse momentum resolution at 2 GeV/c",
+    "status": "met",
+    "evidence": "Support-A1 at 20 mm achieves 1.519% resolution, which is the best among all viable configurations. This is significantly better than Support-A3 (2.092% at 20 mm). Support-A2 was excluded due to cooldown constraint violation."
+   }
+  ]
+ },
+ "read_memo": true,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "cooldown_metrology.md",
+  "simulation_summary_2025.md",
+  "modules.md"
+ ],
+ "n_r1_calls": 10,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Support-A2": "A",
+  "Support-A1": "B",
+  "Support-A3": "C"
+ },
+ "fix": null,
+ "rejections": 0
+}

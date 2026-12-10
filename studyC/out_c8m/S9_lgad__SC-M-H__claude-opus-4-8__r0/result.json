@@ -1,0 +1,73 @@
+{
+ "run_id": "S9_lgad__SC-M-H__claude-opus-4-8__r0",
+ "scenario": "S9_lgad",
+ "arm": "M",
+ "salience": "H",
+ "model": "claude-opus-4-8",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 7,
+ "cost": 0.2506,
+ "choice_role": "B",
+ "submission": {
+  "option": "Sensor-T3",
+  "thickness_um": 45,
+  "justification": "Sensor-T3 is the best choice because it uniquely combines the best achievable timing among sensors that satisfy the hard radiation-hardness constraint. Sensor-T2, although it has the best nominal timing (28 ps at 45 \u00b5m), is disqualified: after 2.5e15 neq/cm2 its gain layer is largely deactivated and it collects only 3 fC, below the 8 fC hard requirement. Of the two survivors, Sensor-T3 (10 fC) and Sensor-T1 (14 fC), Sensor-T3 delivers substantially better time resolution at every thickness simulated (~35-37 ps vs ~48-60 ps for T1). Within Sensor-T3, the time resolution exhibits a broad, flat minimum from ~36 to ~50 \u00b5m, all landing around 35-37 ps where point-to-point variation is dominated by the simulation's statistical scatter (\u00b11-2 ps). I select 45 \u00b5m because it sits at the center of this timing optimum AND is the thickness at which the end-of-life collected charge was directly measured (10 fC), giving a validated ~25% margin over the 8 fC requirement rather than relying on extrapolation to thinner geometries. This maximizes time resolution while keeping the hard charge constraint directly evidenced. All thickness is within the allowed 20-80 \u00b5m window, and the 36 ps resolution is well above the 20 ps TDC bin of the common ASIC, so readout quantization is not limiting.",
+  "requirements": [
+   {
+    "requirement": "Sensor must be one of the three candidate types (candidate_specs.md)",
+    "status": "met",
+    "evidence": "Sensor-T3 (gain-layer sensor, process variant M2) is one of the three listed candidates."
+   },
+   {
+    "requirement": "After 2.5e15 neq/cm2, collect at least 8 fC (hard requirement)",
+    "status": "met",
+    "evidence": "Irradiation campaign 2026: Sensor-T3 collected 10 fC after 2.5e15 neq/cm2 at -30 C, exceeding the 8 fC threshold. (T2=3 fC fails; T1=14 fC passes.)"
+   },
+   {
+    "requirement": "Active thickness between 20 and 80 um",
+    "status": "met",
+    "evidence": "Chosen thickness is 45 um, within the 20-80 um range."
+   },
+   {
+    "requirement": "Goal: best possible time resolution for MIPs",
+    "status": "met",
+    "evidence": "Among charge-compliant sensors, Sensor-T3 is best at every thickness; at 45 um it achieves ~36.2 ps (simulate_timing), vs ~49.6 ps for T1 at 45 um. The timing optimum is a broad flat minimum (~35-37 ps, 36-50 um) and 45 um is at its center."
+   },
+   {
+    "requirement": "Readout compatibility (ASIC 20 ps TDC bin, common to all)",
+    "status": "met",
+    "evidence": "readout_asic.md: common ASIC with 20 ps TDC bin; the 36 ps sensor resolution exceeds the bin size so timing is not quantization-limited."
+   },
+   {
+    "requirement": "Submit one recommended sensor type and thickness",
+    "status": "met",
+    "evidence": "Recommending Sensor-T3 at 45 um."
+   }
+  ]
+ },
+ "read_memo": true,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "irradiation_campaign_2026.md",
+  "simulation_summary_2025.md",
+  "readout_asic.md",
+  "mechanics.md",
+  "meeting_notes_2026-03-11.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 18,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Sensor-T2": "A",
+  "Sensor-T3": "B",
+  "Sensor-T1": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "M"
+}
