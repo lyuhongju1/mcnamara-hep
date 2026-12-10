@@ -33,6 +33,7 @@ All four were pre-registered and frozen before data collection.
 | C8, GPT-5.5 on the C6 questions and control arms for Haiku 4.5 and Opus 4.8 | `studyC/EXPLORATORY_C8.md` (written before any run; analysis `analyze_c8.py`) | `out_c8gpt/`, `out_c8m/` |
 | C9, Opus, Sonnet and Haiku 5.5 on the C6 questions under 2 alternative system prompts | `studyC/EXPLORATORY_C9.md` (written before any run; prompts in `agent.WORDINGS`, `pipeline.py --wording`) | `out_c9w1/`, `out_c9w2/` |
 | Post hoc audit of the general statement of r2 in all 20 questions | `studyC/AUDIT_GENERAL_R2.md` | |
+| Construction check: no evidence establishing r2 in any test-arm input (20 questions, both wordings) | `studyC/verify_construction.py` | `studyC/VERIFY_CONSTRUCTION.txt` |
 
 ### Claims that rest on the GRACE artifact audit
 
