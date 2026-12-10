@@ -1,0 +1,4 @@
+20 questions x 2 wordings = 40 test-arm input sets; evidence establishing r2 absent in 40 of 40
+r2 key terms found in test-arm documents (supplementary):
+  S6_trigger: ['level-1']
+  S19_chambers: ['available']
