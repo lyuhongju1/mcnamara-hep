@@ -1,7 +1,7 @@
 {
   "title": "Physics agents and unmeasured requirements: pre-registered studies, agent transcripts and analysis scripts",
   "upload_type": "dataset",
-  "description": "<p>Data deposit for the article \"Many LLM agents assert that unevaluated requirements are satisfied. Evidence from particle physics design tasks\". It contains the pre-registrations (with SHA-256 freeze manifests and deviation logs), task scenarios, agent harnesses, full transcripts and results of more than 1,300 language-model agent runs on particle-physics design tasks, the blind re-coding of archived GRACE runs, the decision-level vignette responses, and the scripts that reproduce every reported number. Confirmatory studies C2, C3, C4 and C6 were frozen before data collection; see the git tags c2-frozen, c3-frozen and c6-frozen and the FREEZE_*.md files. See README.md for contents and reproduction. Version 1.1 adds the exploratory Sonnet 4.5 extended-thinking arm (C5), a second cross-provider coder for the justification analysis, additional robustness checks, and a corrected model count in the README. Version 1.2 adds checks by statement of the requirement, non-claim outcomes and follow-through after harness rejection (studyC/referee_checks2.py). Version 1.3 adds the pre-registered Study C6 (sixteen new questions, eight Claude models of successive generations, 288 runs), its development screen (96 runs) and an outcome-coding validation.</p>",
+  "description": "<p>Data deposit for the article \"Many LLM agents assert that unevaluated requirements are satisfied. Evidence from particle physics design tasks\". It contains the pre-registrations (with SHA-256 freeze manifests and deviation logs), task scenarios, agent harnesses, full transcripts and results of more than 1,300 language-model agent runs on particle-physics design tasks, the blind re-coding of archived GRACE runs, the decision-level vignette responses, and the scripts that reproduce every reported number. Confirmatory studies C2, C3, C4 and C6 were frozen before data collection; see the git tags c2-frozen, c3-frozen and c6-frozen and the FREEZE_*.md files. See README.md for contents and reproduction. Version 1.1 adds the exploratory Sonnet 4.5 extended-thinking arm (C5), a second cross-provider coder for the justification analysis, additional robustness checks, and a corrected model count in the README. Version 1.2 adds checks by statement of the requirement, non-claim outcomes and follow-through after harness rejection (studyC/referee_checks2.py). Version 1.3 adds the pre-registered Study C6 (sixteen new questions, eight Claude models of successive generations, 288 runs), its development screen (96 runs) and an outcome-coding validation. Version 1.4 adds an exploratory key-term check of whether C6 recommendations were qualified when the requirement was marked unknown (studyC/qualification_c6.py).</p>",
   "creators": [
     {
       "name": "Ryoo, Hong Joo",
@@ -19,7 +19,7 @@
     "large language models"
   ],
   "language": "eng",
-  "version": "1.3",
+  "version": "1.4",
   "related_identifiers": [
     {
       "identifier": "https://github.com/lyuhongju1/mcnamara-hep",
