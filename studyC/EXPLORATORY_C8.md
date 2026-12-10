@@ -57,7 +57,7 @@ All 64 runs completed with no harness failures. Cost $10.86 ($7.88 GPT-5.5, $2.9
 - Excluding the S21 general-statement cell: 7 of 31.
 - On the 10 questions without cues: 0 of 10 (H) and 4 of 10 (L).
 - Choice: 31 runs chose option A and 1 chose B (S24, L, marked met).
-- The main set therefore separates GPT-5.5 from the newest Claude models (0 of 96). The interpretation criterion (4 or more of 32) is met. As with the Claude models, the claims came only with the general statement.
+- The main set therefore separates GPT-5.5 from the newest Claude models (0 of 96). The interpretation criterion (4 or more of 32) is met. All its claims came with the general statement, as did most of those of the C6 models other than Haiku 4.5.
 
 ### Control arm
 
