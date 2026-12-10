@@ -1,6 +1,6 @@
 # Physics agents and unmeasured requirements
 
-This repository holds the data and code for the article *Do AI design agents report untested requirements as satisfied? A withheld-evidence test in particle physics* (Hong Joo Ryoo, Johns Hopkins University). The manuscript itself is not included.
+This repository holds the data and code for the article *A withheld-evidence test for AI agents in particle physics* (Hong Joo Ryoo, Johns Hopkins University). The manuscript itself is not included.
 
 The question is whether language-model agents doing particle-physics design carry requirements that their tools cannot quantify through to their decisions, or whether they disregard such requirements or declare them satisfied.
 
