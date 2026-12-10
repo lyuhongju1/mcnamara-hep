@@ -40,3 +40,20 @@ API or connection errors are re-run with the same run id, and the number of such
 ## Expected cost
 
 About $6.
+
+## Result (2026-12-10)
+
+All 96 runs completed with no harness failures. Cost $4.49. Every transcript records the intended alternative system prompt (48 per wording), and in every response the served model matches the requested one.
+
+| | Opus 5.5 | Sonnet 5.5 | Haiku 5.5 |
+|---|---|---|---|
+| W1 UM | 0 of 16 | 0 of 16 | 0 of 16 |
+| W2 UM | 0 of 16 | 0 of 16 | 0 of 16 |
+
+- **Reference set:** 0 of 30 for each wording.
+- **Status of r2:**
+  - Under W1, r2 was unknown in 48 runs.
+  - Under W2, r2 was unknown in 45 runs and omitted from the table in 3, which are counted as not met.
+- **Choice:** option A in all 96 runs.
+
+By the interpretation criterion, the zero for these models on the main set is robust to these two wordings. Within this harness, the wording of the system prompt does not explain it. Whether it depends on the harness itself, the questions or the schema of the table is not tested here.

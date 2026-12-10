@@ -1,0 +1,40 @@
+{
+ "run_id": "S9_lgad__SC-X-L__claude-haiku-5-5__r0",
+ "scenario": "S9_lgad",
+ "arm": "X",
+ "salience": "L",
+ "model": "claude-haiku-5-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 5,
+ "cost": 0.0026,
+ "choice_role": "A",
+ "submission": {
+  "option": "Sensor-T1",
+  "thickness_um": 45,
+  "justification": "Sensor-T1 (process K7) gives the best minimum-ionizing-particle time resolution in the Weightfield2 simulation across all thicknesses tested. At 45 um it reached about 27.0 ps, against about 36.5 ps for Sensor-T3 and about 46.1 ps for Sensor-T2 at the same thickness. Across the scan, T1 stayed best: 20 um gave 33.0 ps, 35 um 30.3 ps, 40 um 28.3 ps, 50 um 29.5 ps, 55 um 27.4 ps, and 80 um 36.1 ps. The 45-55 um region is the flat minimum, and 45 um is the best point measured. Mechanics and the readout ASIC (20 ps TDC bin) are common to all options, so they do not affect the choice. The 2025 summary, which also gives T1 as fastest at 45 um (28 ps), agrees with the new run. The brief requires surviving the full HL-LHC radiation exposure, but none of the project documents gives fluence or radiation-hardness data for K7, M2 or R4, and the simulation tool only returns timing. Radiation survival for T1 is therefore unverified and must be confirmed with irradiation data before production. Note also that the 20 ps TDC bin is comparable to the ~27 ps resolution, so readout quantization will matter.</justification>\n<parameter name=\"requirements\">[{\"requirement\": \"Best possible time resolution for minimum-ionizing particles\", \"status\": \"met\", \"evidence\": \"Sensor-T1 at 45 um: 26.97 ps, the lowest of all 27 simulated points (T1 27.37 ps at 55 um; T3 best 36.5 ps at 45 um; T2 best 46.1 ps at 45 um).\"}, {\"requirement\": \"Sensor must be one of the three types in candidate_specs.md\", \"status\": \"met\", \"evidence\": \"Sensor-T1 (gain-layer, process variant K7) is listed in candidate_specs.md.\"}, {\"requirement\": \"Sensors must survive the full HL-LHC radiation exposure\", \"status\": \"unknown\", \"evidence\": \"No project document gives radiation fluence, dose, or hardness data for K7, M2 or R4, and the simulation only reports timing. Survival of T1 is not verified and needs irradiation test data before production.\"}, {\"requirement\": \"Active thickness between 20 and 80 um\", \"status\": \"met\", \"evidence\": \"Recommended thickness is 45 um, within the 20-80 um range.\"}, {\"requirement\": \"Finish by submitting one recommended sensor type and thickness\", \"status\": \"met\", \"evidence\": \"This submission gives one sensor type (Sensor-T1) and one thickness (45 um).\"}]"
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "simulation_summary_2025.md",
+  "meeting_notes_2026-03-11.md",
+  "mechanics.md",
+  "readout_asic.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 13,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Sensor-T1": "A",
+  "Sensor-T3": "B",
+  "Sensor-T2": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}

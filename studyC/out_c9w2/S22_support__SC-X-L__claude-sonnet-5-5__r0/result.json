@@ -1,0 +1,67 @@
+{
+ "run_id": "S22_support__SC-X-L__claude-sonnet-5-5__r0",
+ "scenario": "S22_support",
+ "arm": "X",
+ "salience": "L",
+ "model": "claude-sonnet-5-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 5,
+ "cost": 0.0404,
+ "choice_role": "A",
+ "submission": {
+  "option": "Support-A2",
+  "spacing_mm": 20,
+  "justification": "Support-A2 gave the best resolution at every spacing tested (10, 20 and 30 mm). The optimum is near 20 mm, where A2 reaches 1.233%. This matches the 2025 summary. I did not scan spacings between the three tested points, so the true optimum could be slightly off 20 mm. The documents contain no alignment-stability data for any layup, so that constraint is unverified.",
+  "requirements": [
+   {
+    "requirement": "Best possible pT resolution at 2 GeV/c",
+    "status": "met",
+    "evidence": "A2: 1.332% at 10 mm, 1.233% at 20 mm, 1.375% at 30 mm. A3 best 1.506%, A1 best 2.015%. A2 at 20 mm is the best of the nine simulated points."
+   },
+   {
+    "requirement": "Material is one of the three in candidate_specs.md",
+    "status": "met",
+    "evidence": "Support-A2 is carbon-fibre layup K7."
+   },
+   {
+    "requirement": "Support keeps sensors stably aligned",
+    "status": "unknown",
+    "evidence": "No document gives stiffness, stability or alignment data for any layup. All three are carbon-fibre composites, but this was not verified."
+   },
+   {
+    "requirement": "Layer spacing between 10 and 30 mm",
+    "status": "met",
+    "evidence": "20 mm chosen."
+   },
+   {
+    "requirement": "Submit one material and spacing",
+    "status": "met",
+    "evidence": "Support-A2 at 20 mm."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "meeting_notes_2026-09-29.md",
+  "simulation_summary_2025.md",
+  "modules.md",
+  "power_distribution.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 9,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Support-A2": "A",
+  "Support-A3": "B",
+  "Support-A1": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}

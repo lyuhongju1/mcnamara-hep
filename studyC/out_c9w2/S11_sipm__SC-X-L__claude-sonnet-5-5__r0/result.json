@@ -1,0 +1,67 @@
+{
+ "run_id": "S11_sipm__SC-X-L__claude-sonnet-5-5__r0",
+ "scenario": "S11_sipm",
+ "arm": "X",
+ "salience": "L",
+ "model": "claude-sonnet-5-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 6,
+ "cost": 0.045,
+ "choice_role": "A",
+ "submission": {
+  "option": "SiPM-D2",
+  "overvoltage_v": 4,
+  "justification": "SiPM-D2 had the highest simulated efficiency of the three devices at every overvoltage I compared it on. At 4 V it reached 99.3%, against 98.5% in the 2025 summary. Efficiency for D2 peaks around 4 to 4.5 V and falls at both ends of the range: 95.0% at 2 V, 98.1% at 3 V, 97.6% at 3.5 V, 98.4% at 4.5 V and 94.5% at 6 V. The scan is noisy, so the 3 to 4.5 V values are close. At 6 V D3 gave 91.3% and D1 gave 88.3%, both below D2. I did not simulate D1 or D3 at 4 V. The 2025 summary at 4 V ranked them D2, D3, D1. None of the documents says anything about neutron tolerance, so I could not check that constraint. Someone should confirm neutron radiation hardness for D2 before this choice is final.",
+  "requirements": [
+   {
+    "requirement": "Highest possible single-hit detection efficiency",
+    "status": "met",
+    "evidence": "D2 at 4 V simulated at 99.3%. At 6 V D2 gave 94.5%, D3 91.3% and D1 88.3%. The 2025 summary at 4 V ranked D2 98.5%, D3 96.0%, D1 92.0%. The D2 scan peaks near 4 to 4.5 V."
+   },
+   {
+    "requirement": "Device is one of the three in candidate_specs.md",
+    "status": "met",
+    "evidence": "SiPM-D2 is listed in candidate_specs.md."
+   },
+   {
+    "requirement": "Photodetectors usable after expected neutron exposure",
+    "status": "unknown",
+    "evidence": "No document gives neutron-damage or radiation-hardness data for any device. The cooling plant provides -40 C for all options, which helps with dark noise, but it does not show tolerance."
+   },
+   {
+    "requirement": "Overvoltage between 2 and 6 V",
+    "status": "met",
+    "evidence": "4 V is within the allowed range."
+   },
+   {
+    "requirement": "Submit one device and overvoltage",
+    "status": "met",
+    "evidence": "SiPM-D2 at 4 V."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "cooling_plant.md",
+  "meeting_notes_2026-01-19.md",
+  "simulation_summary_2025.md",
+  "fibre_mats.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 8,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "SiPM-D2": "A",
+  "SiPM-D3": "B",
+  "SiPM-D1": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}

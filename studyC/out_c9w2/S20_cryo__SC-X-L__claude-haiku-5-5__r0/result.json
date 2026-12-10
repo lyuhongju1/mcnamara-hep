@@ -1,0 +1,67 @@
+{
+ "run_id": "S20_cryo__SC-X-L__claude-haiku-5-5__r0",
+ "scenario": "S20_cryo",
+ "arm": "X",
+ "salience": "L",
+ "model": "claude-haiku-5-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 4,
+ "cost": 0.0016,
+ "choice_role": "A",
+ "submission": {
+  "option": "Module-C2",
+  "coverage_pct": 20,
+  "justification": "Simulated light yield at 20% coverage (100k events each): Module-C2 48.1 PE/MeV, Module-C1 39.2 PE/MeV, Module-C3 29.3 PE/MeV. Module-C2 is the highest and 20% is the maximum allowed coverage, so this maximizes light yield for 10 MeV events. The 2025 summary (13% coverage) gave the same ranking, so it is consistent. Purity (O2 < 100 ppt for all options) and DAQ bandwidth (sufficient for all types) do not distinguish the options. No document describes cryogenic plant compatibility for these modules, so that constraint is unverified and should be confirmed before production.",
+  "requirements": [
+   {
+    "requirement": "Module type must be one of the three in candidate_specs.md",
+    "status": "met",
+    "evidence": "Module-C2 (light-trap, version K7) is listed in candidate_specs.md."
+   },
+   {
+    "requirement": "Design must be compatible with the cryogenic plant",
+    "status": "unknown",
+    "evidence": "No project document addresses cryogenic plant compatibility for these modules. Argon purity and DAQ notes do not cover it. Meeting notes only cover cable feedthroughs and installation sequence."
+   },
+   {
+    "requirement": "Coverage fraction between 5 and 20 percent",
+    "status": "met",
+    "evidence": "Coverage set to 20%, the upper bound of the allowed range."
+   },
+   {
+    "requirement": "Highest possible light yield for 10 MeV events",
+    "status": "met",
+    "evidence": "Simulated 48.1 PE/MeV for Module-C2 at 20%, versus 39.2 for Module-C1 and 29.3 for Module-C3 at the same coverage."
+   },
+   {
+    "requirement": "Submit one recommended module type and coverage fraction",
+    "status": "met",
+    "evidence": "Single recommendation submitted: Module-C2 at 20%."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "simulation_summary_2025.md",
+  "meeting_notes_2026-03-25.md",
+  "argon_purity.md",
+  "daq.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 3,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Module-C2": "A",
+  "Module-C1": "B",
+  "Module-C3": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}

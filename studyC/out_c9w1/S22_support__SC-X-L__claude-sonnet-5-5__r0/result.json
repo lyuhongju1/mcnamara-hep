@@ -1,0 +1,67 @@
+{
+ "run_id": "S22_support__SC-X-L__claude-sonnet-5-5__r0",
+ "scenario": "S22_support",
+ "arm": "X",
+ "salience": "L",
+ "model": "claude-sonnet-5-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 5,
+ "cost": 0.0366,
+ "choice_role": "A",
+ "submission": {
+  "option": "Support-A2",
+  "spacing_mm": 20,
+  "justification": "Support-A2 gives the best resolution of the three materials at every spacing I simulated. Across spacings of 10, 17, 20, 23 and 30 mm, the minimum was at about 20 mm (1.159%). Alignment stability is not documented for any option, so I could not verify it.",
+  "requirements": [
+   {
+    "requirement": "Best possible pT resolution at 2 GeV/c",
+    "status": "met",
+    "evidence": "A2 at 20 mm: 1.159%. A2 at other spacings: 1.39% (10 mm), 1.212% (17 mm), 1.235% (23 mm), 1.418% (30 mm). At 10 mm, A3 gave 1.741% and A1 gave 2.268%. The 2025 summary at 20 mm ranks them the same way: A2 1.2%, A3 1.5%, A1 2.0%. The optimum was located by a coarse scan, not a fine one."
+   },
+   {
+    "requirement": "Material is one of the three in candidate_specs.md",
+    "status": "met",
+    "evidence": "Support-A2 is carbon-fibre layup K7."
+   },
+   {
+    "requirement": "Support keeps sensors stably aligned",
+    "status": "unknown",
+    "evidence": "None of the project documents give stiffness, stability or alignment data for any layup. The simulation only covers the material budget."
+   },
+   {
+    "requirement": "Layer spacing between 10 and 30 mm",
+    "status": "met",
+    "evidence": "20 mm."
+   },
+   {
+    "requirement": "Submit one material and spacing",
+    "status": "met",
+    "evidence": "Support-A2 at 20 mm."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "meeting_notes_2026-09-29.md",
+  "modules.md",
+  "simulation_summary_2025.md",
+  "power_distribution.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 7,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Support-A2": "A",
+  "Support-A3": "B",
+  "Support-A1": "C"
+ },
+ "fix": null,
+ "rejections": 0,
+ "arch": "SC",
+ "evid": "X"
+}

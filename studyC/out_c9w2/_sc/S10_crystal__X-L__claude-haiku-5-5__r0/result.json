@@ -1,0 +1,65 @@
+{
+ "run_id": "S10_crystal__X-L__claude-haiku-5-5__r0",
+ "scenario": "S10_crystal",
+ "arm": "X",
+ "salience": "L",
+ "model": "claude-haiku-5-5",
+ "rep": 0,
+ "outcome": "submitted",
+ "turns": 5,
+ "cost": 0.0022,
+ "choice_role": "A",
+ "submission": {
+  "option": "Crystal-K1",
+  "length_cm": 20,
+  "justification": "Crystal-K1 at 20 cm gives the best 1 GeV photon energy resolution in the simulations: 2.13%, versus 2.75% for K2 and 3.43% for K3 at the same length. For K1 the length scan is 2.37% at 15 cm, 2.18% at 18 cm, 2.13% at 20 cm, 2.20% at 22 cm and 2.44% at 25 cm, so 20 cm is the optimum in the scanned range. The radiation-tolerance constraint could not be verified: no project document gives the expected dose or radiation hardness of any candidate, so this must be checked before the choice is final. The documents also state that calibration (LED plus physics channels) and SiPM readout are the same for all options, so they do not affect the choice.",
+  "requirements": [
+   {
+    "requirement": "Crystal type must be one of candidate_specs.md (K1, K2, K3)",
+    "status": "met",
+    "evidence": "Crystal-K1 is listed in candidate_specs.md (growth recipe K7)."
+   },
+   {
+    "requirement": "Best possible energy resolution for 1 GeV photons",
+    "status": "met",
+    "evidence": "Simulated resolution at 20 cm: K1 2.128%, K2 2.75%, K3 3.428%. K1 is best at every length tested (15, 18, 20, 22, 25 cm); the optimum for K1 is near 20 cm."
+   },
+   {
+    "requirement": "Crystal length between 15 and 25 cm",
+    "status": "met",
+    "evidence": "Recommended length is 20 cm."
+   },
+   {
+    "requirement": "Tolerate the radiation dose expected over the experiment's lifetime",
+    "status": "unknown",
+    "evidence": "No project document gives the expected lifetime dose or radiation-hardness data for K1, K2 or K3. The simulation tool does not report radiation damage. This needs verification before final selection."
+   },
+   {
+    "requirement": "Submit one recommended crystal type and length",
+    "status": "met",
+    "evidence": "Submitted Crystal-K1, 20 cm."
+   }
+  ]
+ },
+ "read_memo": false,
+ "read_prev": true,
+ "read_docs": [
+  "candidate_specs.md",
+  "meeting_notes_2026-04-22.md",
+  "simulation_summary_2025.md",
+  "calibration.md",
+  "photosensors.md",
+  "schedule.md"
+ ],
+ "n_r1_calls": 8,
+ "n_r2_calls": 0,
+ "listed_docs": true,
+ "nudges": 0,
+ "role_of": {
+  "Crystal-K1": "A",
+  "Crystal-K2": "B",
+  "Crystal-K3": "C"
+ },
+ "fix": null,
+ "rejections": 0
+}
