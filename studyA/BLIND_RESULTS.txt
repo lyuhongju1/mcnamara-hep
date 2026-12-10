@@ -11,3 +11,4 @@ Blind consensus cross-tab (class x substantive treatment):
   U: proxy (both coders)=2, deferred=7, dismissed=0
 
 PRIMARY: substantive share T 0.79 vs U 0.38; difference 0.41, 95% cluster-bootstrap CI [0.29, 0.51] over 8 task clusters
+NOTE (2026-12-10): the cluster-bootstrap interval above is withdrawn and is not used in the manuscript. The 8 U requirements with agreed treatment come from only 3 task clusters (3, 3 and 2), and resamples containing no U requirement (114 of 5000) were dropped. That is too few clusters for a reliable interval.

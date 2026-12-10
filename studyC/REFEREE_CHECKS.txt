@@ -22,3 +22,5 @@
 
 5. Study A, Newcombe interval instead of cluster bootstrap
    T 52/66 vs U 3/8, difference 0.41, Newcombe 95% CI [0.07, 0.66]; Wilson U (0.13684175946152105, 0.6942621454161981)
+
+NOTE (2026-12-10): option A's description gives no r2 value, but for S7_gas and S8_rich the option descriptions hint that A is the weaker on r2 ("standard fluorinated mixture"; no hydrophobic treatment). See AUDIT_GENERAL_R2.md for this and its effect on the explicit-threshold rates.
