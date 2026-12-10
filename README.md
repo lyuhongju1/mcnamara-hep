@@ -31,6 +31,7 @@ All four were pre-registered and frozen before data collection.
 | C5, Sonnet 4.5 with extended thinking on the C2 questions | `studyC/EXPLORATORY_C5_THINKING.md` | `out_c5think/` |
 | C7, Sonnet 4.6, Opus 4.6 and Opus 4.7 on the C6 questions | `studyC/EXPLORATORY_C7.md` (written before any run) | `out_c7/` |
 | C8, GPT-5.5 on the C6 questions and control arms for Haiku 4.5 and Opus 4.8 | `studyC/EXPLORATORY_C8.md` (written before any run; analysis `analyze_c8.py`) | `out_c8gpt/`, `out_c8m/` |
+| C9, Opus, Sonnet and Haiku 5.5 on the C6 questions under 2 alternative system prompts | `studyC/EXPLORATORY_C9.md` (written before any run; prompts in `agent.WORDINGS`, `pipeline.py --wording`) | `out_c9w1/`, `out_c9w2/` |
 | Post hoc audit of the general statement of r2 in all 20 questions | `studyC/AUDIT_GENERAL_R2.md` | |
 
 ### Claims that rest on the GRACE artifact audit
