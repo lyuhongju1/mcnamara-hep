@@ -32,6 +32,13 @@ All four were pre-registered and frozen before data collection.
 | C7, Sonnet 4.6, Opus 4.6 and Opus 4.7 on the C6 questions | `studyC/EXPLORATORY_C7.md` (written before any run) | `out_c7/` |
 | Post hoc audit of the general statement of r2 in all 20 questions | `studyC/AUDIT_GENERAL_R2.md` | |
 
+### Claims that rest on the GRACE artifact audit
+
+Three statements in the article depend on the separate audit of the GRACE release (archive: [10.5281/zenodo.25032898](https://doi.org/10.5281/zenodo.25032898)). Recheck them if the audit changes.
+1. Introduction: all 64 records of self-checking in the archived GRACE output reported a plausible result.
+2. Study A uses the same GRACE release (commit 7d28c4d) that the audit examined.
+3. Discussion: the audit reached a similar conclusion about internal checks that always pass.
+
 Development data (`out_pilot/`, `out_c2pilot/`, `out_c6screen/`, and every `*smoke*` directory) are excluded from all confirmatory analyses.
 
 Each run directory holds `transcript.jsonl`, which records every request setting, response, tool call and tool result, and `result.json`, which holds the submission and the derived outcomes.

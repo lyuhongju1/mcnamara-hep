@@ -30,6 +30,12 @@
       "identifier": "arXiv:2605.08956",
       "relation": "references",
       "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.25032898",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "doi"
     }
   ],
   "notes": "Funding: NSF Graduate Research Fellowship Program, Grant No. DGE-2139757. API credits from Anthropic's AI for Science program. Data: CC BY 4.0. Scripts: MIT."
